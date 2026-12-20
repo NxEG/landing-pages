@@ -276,6 +276,19 @@ def sec_proof(page, lang):
     return (f'<section><div class="wrap"><div class="sec-head"><h2>{esc(d["proof_title"])}</h2><p>{esc(d["proof_sub"])}</p></div>'
             f'<div class="proof">{cells}</div></div></section>')
 
+
+def sec_gallery(page, lang):
+    g = page.get('gallery')
+    if not g:
+        return ''
+    d = page[lang]
+    cells = ''.join(
+        f'<figure style="margin:0"><img src="{PATH}/assets/img/{i["f"]}" alt="{esc(i["alt_" + lang])}" '
+        f'width="1200" height="900" loading="lazy" style="border-radius:16px;border:1px solid var(--line)">'
+        f'<figcaption class="proof-cap">{esc(i["cap_" + lang])}</figcaption></figure>' for i in g)
+    return (f'<section><div class="wrap"><div class="sec-head"><h2>{esc(d["gallery_title"])}</h2><p>{esc(d["gallery_sub"])}</p></div>'
+            f'<div class="proof">{cells}</div></div></section>')
+
 def sec_final(page, lang):
     d = page[lang]
     return (f'<section><div class="wrap"><div class="final"><h2>{esc(d["final"]["h"])}</h2><p>{esc(d["final"]["p"])}</p>'
@@ -328,13 +341,13 @@ def art_block(page, lang):
     return f'<div class="hero-art"><div class="art">{svg}</div></div>'
 
 ORDER = {
-    1: ['intro', 'code', 'features', 'stats', 'inside', 'proof', 'quote', 'packages', 'forwhom', 'steps', 'faq', 'related', 'final'],
+    1: ['intro', 'gallery', 'code', 'features', 'stats', 'inside', 'proof', 'quote', 'packages', 'forwhom', 'steps', 'faq', 'related', 'final'],
     2: ['intro', 'code', 'inside', 'stats', 'features', 'proof', 'quote', 'steps', 'packages', 'forwhom', 'faq', 'related', 'final'],
     3: ['features', 'intro', 'code', 'stats', 'proof', 'quote', 'packages', 'steps', 'inside', 'forwhom', 'faq', 'related', 'final'],
 }
 FUNCS = {'intro': sec_intro, 'features': sec_features, 'inside': sec_inside, 'forwhom': sec_forwhom,
          'steps': sec_steps, 'faq': sec_faq, 'stats': sec_stats, 'quote': sec_quote,
-         'proof': sec_proof, 'final': sec_final, 'packages': sec_packages, 'code': sec_code}
+         'proof': sec_proof, 'gallery': sec_gallery, 'final': sec_final, 'packages': sec_packages, 'code': sec_code}
 
 COPY_SCRIPT = r'''<script>
 document.querySelectorAll('.copy-btn').forEach(function(b){b.addEventListener('click',function(){

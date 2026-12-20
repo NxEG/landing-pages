@@ -252,3 +252,5 @@ html[dir="rtl"] .quote{border-radius:14px 0 0 14px}
 .code-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
 .code-links .btn{padding:13px 22px;font-size:15px}
 .sec-tight .wrap.narrow p + p{margin-top:1.1em}
+.hero-img{width:min(420px,86%)}
+@media (max-width:960px){.hero-img{width:min(320px,80%)}}
