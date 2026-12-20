@@ -26,10 +26,10 @@ PAGES['live-wallpapers'] = {
          'cap_ar': 'الرخصة والتسليم', 'cap_en': 'Licence and delivery'},
     ],
     'hero_image': {
-        'f': 'wp-cover.webp',
+        'f': 'wp-hero.webp',
         'plain': True,
-        'alt_ar': 'خلفية لايف على شاشة هاتف',
-        'alt_en': 'A live wallpaper running on a phone screen',
+        'alt_ar': 'خلفية لايف حقيقية على شاشة هاتف وبانوراما على شاشة كمبيوتر',
+        'alt_en': 'A real live wallpaper on a phone screen and a panorama on a desktop screen',
         'note_ar': 'نماذج من المجلد',
         'note_en': 'Samples from the vault',
     },
