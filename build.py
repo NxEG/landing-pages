@@ -214,7 +214,7 @@ def sec_features(page, lang):
     cards = ''.join(
         f'<div class="card"><div class="ico">{i+1}</div><h3>{esc(f["t"])}</h3><p>{esc(f["d"])}</p></div>'
         for i, f in enumerate(d['features']))
-    return (f'<section class="sec-surface"><div class="wrap">'
+    return (f'<section id="what" class="sec-surface"><div class="wrap">'
             f'<div class="sec-head"><h2>{esc(d["features_title"])}</h2><p>{esc(d["features_sub"])}</p></div>'
             f'<div class="cards c3">{cards}</div></div></section>')
 
@@ -251,7 +251,7 @@ def sec_faq(page, lang):
         return ''
     items = ''.join(f'<details class="faq-item"><summary>{esc(q["q"])}</summary><div class="a">{esc(q["a"])}</div></details>'
                     for q in d['faq'])
-    return (f'<section class="sec-surface"><div class="wrap"><div class="sec-head"><h2>{esc(d["faq_title"])}</h2></div>'
+    return (f'<section id="faq" class="sec-surface"><div class="wrap"><div class="sec-head"><h2>{esc(d["faq_title"])}</h2></div>'
             f'<div class="faq">{items}</div></div></section>')
 
 def sec_stats(page, lang):
@@ -282,12 +282,18 @@ def sec_gallery(page, lang):
     if not g:
         return ''
     d = page[lang]
-    cells = ''.join(
-        f'<figure style="margin:0"><img src="{PATH}/assets/img/{i["f"]}" alt="{esc(i["alt_" + lang])}" '
-        f'width="1200" height="900" loading="lazy" style="border-radius:16px;border:1px solid var(--line)">'
-        f'<figcaption class="proof-cap">{esc(i["cap_" + lang])}</figcaption></figure>' for i in g)
-    return (f'<section><div class="wrap"><div class="sec-head"><h2>{esc(d["gallery_title"])}</h2><p>{esc(d["gallery_sub"])}</p></div>'
-            f'<div class="proof">{cells}</div></div></section>')
+    def cell(i):
+        w = i.get('w', 1200); h = i.get('h', 900)
+        style = 'border-radius:16px;border:1px solid var(--line);width:100%;height:auto'
+        if i.get('maxw'):
+            style += f';max-width:{i["maxw"]}px'
+        return (f'<figure style="margin:0"><img src="{PATH}/assets/img/{i["f"]}" alt="{esc(i["alt_" + lang])}" '
+                f'width="{w}" height="{h}" loading="lazy" style="{style}">'
+                f'<figcaption class="proof-cap">{esc(i["cap_" + lang])}</figcaption></figure>')
+    cls = 'proof one' if len(g) == 1 else 'proof'
+    cells = ''.join(cell(i) for i in g)
+    return (f'<section id="inside"><div class="wrap"><div class="sec-head"><h2>{esc(d["gallery_title"])}</h2><p>{esc(d["gallery_sub"])}</p></div>'
+            f'<div class="{cls}">{cells}</div></div></section>')
 
 def sec_final(page, lang):
     d = page[lang]
@@ -331,8 +337,9 @@ def art_block(page, lang):
     if page.get('hero_image'):
         hi = page['hero_image']
         if hi.get('plain'):
+            w = f' style="max-width:{hi["w"]}px"' if hi.get('w') else ''
             return (f'<div class="hero-art"><img class="hero-img" src="{PATH}/assets/img/{hi["f"]}" '
-                    f'alt="{esc(hi["alt_" + lang])}" loading="eager">'
+                    f'alt="{esc(hi["alt_" + lang])}" loading="eager"{w}>'
                     f'<div class="hero-note">{esc(hi["note_" + lang])}</div></div>')
         return (f'<div class="hero-art"><div class="phone-frame"><img src="{PATH}/assets/img/{hi["f"]}" '
                 f'alt="{esc(hi["alt_" + lang])}"></div>'
