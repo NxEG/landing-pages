@@ -77,6 +77,42 @@ def art_svg(seed, c1, c2, variant):
             f'<rect width="{w}" height="{h}" fill="url(#{gid})"/>' + ''.join(shapes) + '</svg>')
 
 # ---------------------------------------------------------------- helpers
+
+AR_DIGITS = str.maketrans('\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669', '0123456789')
+
+def validate_prices():
+    errs = []
+    for slug, it in CAT['items'].items():
+        for lang, cur, key in (('ar', 'sar', 'anchor_ar'), ('en', 'usd', 'anchor_en')):
+            a = it.get(key) or ''
+            if not a:
+                continue
+            if lang == 'ar' and '$' in a:
+                errs.append(f'{slug}: dollar sign in Arabic anchor')
+            if lang == 'en' and ('\u0631\u064a\u0627\u0644' in a or '\u0631.\u0633' in a):
+                errs.append(f'{slug}: riyal in English anchor')
+            nums = re.findall(r'[0-9]+(?:[.,][0-9]+)?', a.translate(AR_DIGITS).replace(',', ''))
+            if nums and not it.get('anchor_unit'):
+                try:
+                    v = float(nums[0])
+                except ValueError:
+                    continue
+                if v <= float(it[cur]):
+                    errs.append(f'{slug} [{lang}]: anchor {v} is not above price {it[cur]}')
+    if errs:
+        raise SystemExit('PRICE ANCHOR ERRORS:\n  ' + '\n  '.join(errs))
+
+SERVICE_SUBS = {
+    'custom-live-wallpaper': ('\u062a\u0635\u0645\u064a\u0645 \u0645\u062e\u0635\u0635', 'Custom design'),
+    'seo-service': ('\u062e\u062f\u0645\u0627\u062a \u0627\u0644\u0633\u064a\u0648', 'SEO services'),
+    'backlinks': ('\u062e\u062f\u0645\u0627\u062a \u0627\u0644\u0631\u0648\u0627\u0628\u0637', 'Link building'),
+    'app-development': ('\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u062a\u0637\u0628\u064a\u0642\u0627\u062a', 'App development'),
+    'wordpress-site': ('\u0628\u0646\u0627\u0621 \u0627\u0644\u0645\u0648\u0627\u0642\u0639', 'Website builds'),
+    'github-site': ('\u0628\u0646\u0627\u0621 \u0627\u0644\u0645\u0648\u0627\u0642\u0639', 'Website builds'),
+    'ebook-service': ('\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0643\u062a\u0628', 'Book design'),
+    'branding': ('\u0627\u0644\u0647\u0648\u064a\u0629 \u0627\u0644\u0628\u0635\u0631\u064a\u0629', 'Brand identity'),
+}
+
 def esc(s):
     return html.escape(s or '')
 
@@ -115,9 +151,9 @@ def buy_block(page, lang, compact=False):
     anchor = item.get('anchor_' + lang) or ''
     charge_note = ''
     if amount:
-        price = (f'<div class="price"><b>{esc(money(lang, item))}</b>'
+        price = (f'<div class="price">'
                  + (f'<s class="anchor">{esc(anchor)}</s>' if anchor else '')
-                 + f'</div><div class="price-note">{esc(note)}</div>')
+                 + f'<b>{esc(money(lang, item))}</b></div><div class="price-note">{esc(note)}</div>')
         form = paypal_form(page, lang, amount, page[lang]['cta'])
         methods = '<div class="pay-methods">Visa \u00b7 Mastercard \u00b7 PayPal \u00b7 Apple Pay</div>'
         if lang == 'ar':
@@ -285,8 +321,8 @@ def hero(page, lang):
                 f'<div class="hero-art" style="max-width:720px;margin:38px auto 0">{art}</div></div></div></header>')
     side = f'<div>{head}<ul class="hero-bullets">{bullets}</ul><div class="hero-cta">{cta}</div>{buy}</div>'
     if v == 3:
-        return f'<header class="hero"><div class="wrap"><div class="hero-grid"><div>{art}</div>{side}</div></div></header>'
-    return f'<header class="hero"><div class="wrap"><div class="hero-grid">{side}<div>{art}</div></div></div></header>'
+        return f'<header class="hero"><div class="wrap"><div class="hero-grid"><div class="hero-art-col">{art}</div><div class="hero-side">{side}</div></div></div></header>'
+    return f'<header class="hero"><div class="wrap"><div class="hero-grid"><div class="hero-side">{side}</div><div class="hero-art-col">{art}</div></div></div></header>'
 
 def art_block(page, lang):
     if page.get('hero_image'):
@@ -391,7 +427,7 @@ def render(page, lang, pages):
 </head>
 <body style="--accent:{page['accent']};--accent-2:{page['accent2']};--tint:{page['tint']}">
 <header class="site-head"><div class="wrap">
-  <a class="brand" href="{PATH}/"><span class="brand-mark">S</span><span>SeoCraft<span style="opacity:.45"> · </span>{esc(d["brand_sub"])}</span></a>
+  <a class="brand" href="{PATH}/"><span class="brand-mark">S</span><span>SeoCraft<span class="brand-sub"><span style="opacity:.45"> · </span>{esc((SERVICE_SUBS.get(page["slug"]) or ("", ""))[0 if lang == "ar" else 1] or d["brand_sub"])}</span></span></a>
   <nav class="head-nav">
     <a class="hide-sm" href="{PATH}/">{esc(d["nav_all"])}</a>
     <a class="hide-sm" href="#what">{esc(d["nav_what"])}</a>
@@ -491,6 +527,7 @@ def write(path, content):
     open(full, 'w', encoding='utf-8').write(content)
 
 def main():
+    validate_prices()
     pages = load_pages()
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)

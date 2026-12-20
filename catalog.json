@@ -2,26 +2,166 @@
   "business": "sales700m@gmail.com",
   "site_base": "https://nxeg.github.io/landing-pages",
   "items": {
-    "live-wallpapers": {"usd": 6.99, "sar": 25, "anchor_ar": "كان ٤ ريال للخلفية الواحدة", "anchor_en": "was $4 per wallpaper", "note_ar": "دفعة واحدة — وصول مدى الحياة", "note_en": "One-time payment — lifetime access"},
-    "kids-interactive": {"usd": 14.99, "sar": 59, "anchor_ar": "كان 39 ريال", "anchor_en": "was $39", "note_ar": "دفعة واحدة — ملكية مدى الحياة", "note_en": "One-time payment — lifetime ownership"},
-    "kids-comics": {"usd": 12.99, "sar": 49, "anchor_ar": "كان 34 ريال", "anchor_en": "was $34", "note_ar": "دفعة واحدة — ملكية مدى الحياة", "note_en": "One-time payment — lifetime ownership"},
-    "recipes-bundle": {"usd": 11.99, "sar": 45, "anchor_ar": "كان 29 ريال", "anchor_en": "was $29", "note_ar": "دفعة واحدة — ملكية مدى الحياة", "note_en": "One-time payment — lifetime ownership"},
-    "planners": {"usd": 9.99, "sar": 39, "anchor_ar": "كان 27 ريال", "anchor_en": "was $27", "note_ar": "دفعة واحدة — ملكية مدى الحياة", "note_en": "One-time payment — lifetime ownership"},
-    "ai-prompts": {"usd": 8.99, "sar": 35, "anchor_ar": "كان 24 ريال", "anchor_en": "was $24", "note_ar": "دفعة واحدة — ملكية مدى الحياة", "note_en": "One-time payment — lifetime ownership"},
-    "wall-art": {"usd": 7.99, "sar": 29, "anchor_ar": "كان ٤ ريال للتصميم الواحد", "anchor_en": "was $4 per single design", "note_ar": "دفعة واحدة — تجديد مدى الحياة", "note_en": "One-time payment — lifetime updates"},
-    "clipart": {"usd": 7.99, "sar": 29, "anchor_ar": "كان ٤ ريال للتصميم الواحد", "anchor_en": "was $4 per single design", "note_ar": "دفعة واحدة — تجديد مدى الحياة", "note_en": "One-time payment — lifetime updates"},
-    "custom-live-wallpaper": {"usd": 19.99, "sar": 75, "anchor_ar": "", "anchor_en": "", "note_ar": "سعر ثابت للخدمة الشخصية", "note_en": "Fixed price for a personal service"},
-    "seo-service": {"usd": 349, "sar": 1299, "from": true, "anchor_ar": "", "anchor_en": "", "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء", "note_en": "Starting price — fixed before work begins",
+    "live-wallpapers": {
+      "usd": 6.99,
+      "sar": 25,
+      "anchor_ar": "كان ٤ ريال للخلفية الواحدة",
+      "anchor_en": "was $4 per wallpaper",
+      "note_ar": "دفعة واحدة — وصول مدى الحياة",
+      "note_en": "One-time payment — lifetime access",
+      "anchor_unit": true
+    },
+    "kids-interactive": {
+      "usd": 14.99,
+      "sar": 59,
+      "anchor_ar": "كان ١٤٩ ريال",
+      "anchor_en": "was $39",
+      "note_ar": "دفعة واحدة — ملكية مدى الحياة",
+      "note_en": "One-time payment — lifetime ownership"
+    },
+    "kids-comics": {
+      "usd": 12.99,
+      "sar": 49,
+      "anchor_ar": "كان ١٢٩ ريال",
+      "anchor_en": "was $34",
+      "note_ar": "دفعة واحدة — ملكية مدى الحياة",
+      "note_en": "One-time payment — lifetime ownership"
+    },
+    "recipes-bundle": {
+      "usd": 11.99,
+      "sar": 45,
+      "anchor_ar": "كان ١٠٩ ريال",
+      "anchor_en": "was $29",
+      "note_ar": "دفعة واحدة — ملكية مدى الحياة",
+      "note_en": "One-time payment — lifetime ownership"
+    },
+    "planners": {
+      "usd": 9.99,
+      "sar": 39,
+      "anchor_ar": "كان ٩٩ ريال",
+      "anchor_en": "was $27",
+      "note_ar": "دفعة واحدة — ملكية مدى الحياة",
+      "note_en": "One-time payment — lifetime ownership"
+    },
+    "ai-prompts": {
+      "usd": 8.99,
+      "sar": 35,
+      "anchor_ar": "كان ٩٠ ريال",
+      "anchor_en": "was $24",
+      "note_ar": "دفعة واحدة — ملكية مدى الحياة",
+      "note_en": "One-time payment — lifetime ownership"
+    },
+    "wall-art": {
+      "usd": 7.99,
+      "sar": 29,
+      "anchor_ar": "كان ٤ ريال للتصميم الواحد",
+      "anchor_en": "was $4 per single design",
+      "note_ar": "دفعة واحدة — تجديد مدى الحياة",
+      "note_en": "One-time payment — lifetime updates",
+      "anchor_unit": true
+    },
+    "clipart": {
+      "usd": 7.99,
+      "sar": 29,
+      "anchor_ar": "كان ٤ ريال للتصميم الواحد",
+      "anchor_en": "was $4 per single design",
+      "note_ar": "دفعة واحدة — تجديد مدى الحياة",
+      "note_en": "One-time payment — lifetime updates",
+      "anchor_unit": true
+    },
+    "custom-live-wallpaper": {
+      "usd": 19.99,
+      "sar": 75,
+      "anchor_ar": "",
+      "anchor_en": "",
+      "note_ar": "سعر ثابت للخدمة الشخصية",
+      "note_en": "Fixed price for a personal service"
+    },
+    "seo-service": {
+      "usd": 349,
+      "sar": 1299,
+      "from": true,
+      "anchor_ar": "",
+      "anchor_en": "",
+      "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
+      "note_en": "Starting price — fixed before work begins",
       "packages": [
-        {"key": "founding", "sar": 1299, "usd": 349, "for_ar": "الإسعافات الأولية للمواقع الجديدة أو المتعثرة", "for_en": "First aid for a new or stuck site"},
-        {"key": "growth", "sar": 1699, "usd": 459, "for_ar": "إصلاح شامل ومحتوى قوي وروابط", "for_en": "Full fix, strong content and links"},
-        {"key": "dominance", "sar": 2499, "usd": 669, "for_ar": "الحل المتكامل للكلمات الصعبة", "for_en": "The full package for hard keywords"}
-      ]},
-    "backlinks": {"usd": 79, "sar": 299, "from": true, "anchor_ar": "", "anchor_en": "", "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء", "note_en": "Starting price — fixed before work begins"},
-    "app-development": {"usd": 529, "sar": 1999, "from": true, "anchor_ar": "", "anchor_en": "", "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء", "note_en": "Starting price — fixed before work begins"},
-    "wordpress-site": {"usd": 219, "sar": 799, "from": true, "anchor_ar": "", "anchor_en": "", "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء", "note_en": "Starting price — fixed before work begins"},
-    "github-site": {"usd": 139, "sar": 499, "from": true, "anchor_ar": "", "anchor_en": "", "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء", "note_en": "Starting price — fixed before work begins"},
-    "ebook-service": {"usd": 109, "sar": 399, "from": true, "anchor_ar": "", "anchor_en": "", "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء", "note_en": "Starting price — fixed before work begins"},
-    "branding": {"usd": 239, "sar": 899, "from": true, "anchor_ar": "", "anchor_en": "", "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء", "note_en": "Starting price — fixed before work begins"}
+        {
+          "key": "founding",
+          "sar": 1299,
+          "usd": 349,
+          "for_ar": "الإسعافات الأولية للمواقع الجديدة أو المتعثرة",
+          "for_en": "First aid for a new or stuck site"
+        },
+        {
+          "key": "growth",
+          "sar": 1699,
+          "usd": 459,
+          "for_ar": "إصلاح شامل ومحتوى قوي وروابط",
+          "for_en": "Full fix, strong content and links"
+        },
+        {
+          "key": "dominance",
+          "sar": 2499,
+          "usd": 669,
+          "for_ar": "الحل المتكامل للكلمات الصعبة",
+          "for_en": "The full package for hard keywords"
+        }
+      ]
+    },
+    "backlinks": {
+      "usd": 79,
+      "sar": 299,
+      "from": true,
+      "anchor_ar": "",
+      "anchor_en": "",
+      "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
+      "note_en": "Starting price — fixed before work begins"
+    },
+    "app-development": {
+      "usd": 529,
+      "sar": 1999,
+      "from": true,
+      "anchor_ar": "",
+      "anchor_en": "",
+      "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
+      "note_en": "Starting price — fixed before work begins"
+    },
+    "wordpress-site": {
+      "usd": 219,
+      "sar": 799,
+      "from": true,
+      "anchor_ar": "",
+      "anchor_en": "",
+      "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
+      "note_en": "Starting price — fixed before work begins"
+    },
+    "github-site": {
+      "usd": 139,
+      "sar": 499,
+      "from": true,
+      "anchor_ar": "",
+      "anchor_en": "",
+      "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
+      "note_en": "Starting price — fixed before work begins"
+    },
+    "ebook-service": {
+      "usd": 109,
+      "sar": 399,
+      "from": true,
+      "anchor_ar": "",
+      "anchor_en": "",
+      "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
+      "note_en": "Starting price — fixed before work begins"
+    },
+    "branding": {
+      "usd": 239,
+      "sar": 899,
+      "from": true,
+      "anchor_ar": "",
+      "anchor_en": "",
+      "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
+      "note_en": "Starting price — fixed before work begins"
+    }
   }
 }
