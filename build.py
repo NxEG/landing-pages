@@ -82,25 +82,18 @@ AR_DIGITS = str.maketrans('\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u066
 
 def validate_prices():
     errs = []
+    def check(label, usd, sar):
+        if abs(float(sar) - float(usd) * 3.75) > 1.0:
+            errs.append(f'{label}: SAR {sar} is not USD {usd} x 3.75 (diff {abs(float(sar) - float(usd) * 3.75):.2f})')
     for slug, it in CAT['items'].items():
-        for lang, cur, key in (('ar', 'sar', 'anchor_ar'), ('en', 'usd', 'anchor_en')):
-            a = it.get(key) or ''
-            if not a:
-                continue
-            if lang == 'ar' and '$' in a:
-                errs.append(f'{slug}: dollar sign in Arabic anchor')
-            if lang == 'en' and ('\u0631\u064a\u0627\u0644' in a or '\u0631.\u0633' in a):
-                errs.append(f'{slug}: riyal in English anchor')
-            nums = re.findall(r'[0-9]+(?:[.,][0-9]+)?', a.translate(AR_DIGITS).replace(',', ''))
-            if nums and not it.get('anchor_unit'):
-                try:
-                    v = float(nums[0])
-                except ValueError:
-                    continue
-                if v <= float(it[cur]):
-                    errs.append(f'{slug} [{lang}]: anchor {v} is not above price {it[cur]}')
+        for k in ('anchor_ar', 'anchor_en', 'anchor_unit'):
+            if k in it:
+                errs.append(f'{slug}: strike-through anchor present ({k}) — anchors are not allowed')
+        check(slug, it['usd'], it['sar'])
+        for pk in (it.get('packages') or []):
+            check(f'{slug}/{pk["key"]}', pk['usd'], pk['sar'])
     if errs:
-        raise SystemExit('PRICE ANCHOR ERRORS:\n  ' + '\n  '.join(errs))
+        raise SystemExit('PRICE ERRORS:\n  ' + '\n  '.join(errs))
 
 SERVICE_SUBS = {
     'custom-live-wallpaper': ('\u062a\u0635\u0645\u064a\u0645 \u0645\u062e\u0635\u0635', 'Custom design'),
@@ -148,19 +141,16 @@ def buy_block(page, lang, compact=False):
     item = CAT['items'].get(page.get('price_key', ''), {})
     amount = item.get('usd')
     note = item.get('note_' + lang) or ''
-    anchor = item.get('anchor_' + lang) or ''
     charge_note = ''
     if amount:
-        price = (f'<div class="price">'
-                 + (f'<s class="anchor">{esc(anchor)}</s>' if anchor else '')
-                 + f'<b>{esc(money(lang, item))}</b></div><div class="price-note">{esc(note)}</div>')
+        price = f'<div class="price"><b>{esc(money(lang, item))}</b></div><div class="price-note">{esc(note)}</div>'
         form = paypal_form(page, lang, amount, page[lang]['cta'])
         methods = '<div class="pay-methods">Visa \u00b7 Mastercard \u00b7 PayPal \u00b7 Apple Pay</div>'
         if lang == 'ar':
             charge_note = ('<div class="charge-note">\u064a\u064f\u062d\u0635\u0651\u0644 \u0627\u0644\u0645\u0628\u0644\u063a '
-                           '\u0628\u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0639\u0628\u0631 PayPal \u0628\u0645\u0627 '
-                           '\u064a\u0639\u0627\u062f\u0644 ' + f'{item["sar"]:,}' + ' \u0631.\u0633 '
-                           '(PayPal \u0644\u0627 \u064a\u062f\u0639\u0645 \u0627\u0644\u0631\u064a\u0627\u0644)</div>')
+                           '\u0628\u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0639\u0628\u0631 PayPal \u2014 '
+                           '\u0645\u0627 \u064a\u0639\u0627\u062f\u0644 ' + f'{item["sar"]:,}' + ' \u0631.\u0633 '
+                           '\u0628\u0633\u0639\u0631 3.75</div>')
     else:
         pend = '\u0627\u0644\u0633\u0639\u0631 \u0639\u0646\u062f \u0627\u0644\u0637\u0644\u0628' if lang == 'ar' else 'Price on request'
         price = f'<div class="price price-pending"><b>{pend}</b></div>'
