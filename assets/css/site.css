@@ -293,11 +293,9 @@ html[dir="rtl"] h1 .hl,html[dir="rtl"] .stat b{background:none;-webkit-backgroun
 @media (max-width:560px){.brand-sub{display:none}.site-head .wrap{gap:10px}.brand{font-size:14.5px}}
 
 
-/* ---------- wallpaper sample gallery (masonry wall) ---------- */
-.proof.wall{columns:2;column-gap:12px;max-width:420px;margin-inline:auto;display:block}
-@media (min-width:900px){.proof.wall{columns:3;max-width:640px;column-gap:16px}}
-.proof.wall .wall-card{break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid;
-  background:#0b1020;border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:10px;
-  margin:0 auto 12px;display:block;max-width:180px;box-shadow:0 10px 24px rgba(10,15,35,.14)}
-.proof.wall img{display:block;width:100%;height:auto;border:0;border-radius:10px;background:#0b1020}
-.proof.wall .proof-cap{margin-top:9px;font-size:12px;line-height:1.5;color:#c7cedb;text-align:center}
+/* ---------- native-size wallpaper previews ---------- */
+.proof.wall{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:8px;max-width:318px;margin-inline:auto}
+@media (min-width:900px){.proof.wall{max-width:none}}
+.proof.wall .wall-card{box-sizing:border-box;flex:0 1 calc((100% - 16px)/3);max-width:100px;background:#0b1020;border:1px solid rgba(255,255,255,.10);border-radius:13px;padding:8px 5px;margin:0;box-shadow:0 4px 12px rgba(10,15,35,.12)}
+.proof.wall img{display:block;width:auto;max-width:60px;height:auto;margin-inline:auto;border:0;border-radius:5px;image-rendering:auto;background:#0b1020}
+.proof.wall .proof-cap{margin-top:6px;font-size:12px;line-height:1.5;color:#e4e8ef;text-align:center}
