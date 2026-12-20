@@ -293,9 +293,18 @@ html[dir="rtl"] h1 .hl,html[dir="rtl"] .stat b{background:none;-webkit-backgroun
 @media (max-width:560px){.brand-sub{display:none}.site-head .wrap{gap:10px}.brand{font-size:14.5px}}
 
 
-/* ---------- native-size wallpaper previews ---------- */
+/* ---------- native-size wallpaper previews ----------
+   Data-driven: add any number of entries to the page's 'gallery' list
+   ({'f','w','h','alt_ar','alt_en','cap_ar','cap_en'}, w/h = real pixel size).
+   Small previews (all under 160px wide) render as compact cards; a gallery
+   with any image 160px or wider switches to 'big' automatically, where each
+   card hugs its image at native size with no upscaling and no CSS change. */
 .proof.wall{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:8px;max-width:318px;margin-inline:auto}
 @media (min-width:900px){.proof.wall{max-width:none}}
 .proof.wall .wall-card{box-sizing:border-box;flex:0 1 calc((100% - 16px)/3);max-width:100px;background:#0b1020;border:1px solid rgba(255,255,255,.10);border-radius:13px;padding:8px 5px;margin:0;box-shadow:0 4px 12px rgba(10,15,35,.12)}
 .proof.wall img{display:block;width:auto;max-width:60px;height:auto;margin-inline:auto;border:0;border-radius:5px;image-rendering:auto;background:#0b1020}
 .proof.wall .proof-cap{margin-top:6px;font-size:12px;line-height:1.5;color:#e4e8ef;text-align:center}
+.proof.wall.big{gap:14px;max-width:100%}
+.proof.wall.big .wall-card{flex:0 0 auto;max-width:100%;padding:10px;border-radius:16px}
+.proof.wall.big img{max-width:100%;border-radius:10px}
+.proof.wall.big .proof-cap{max-width:280px;margin-inline:auto;font-size:12.5px;color:#c7cedb}

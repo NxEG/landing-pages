@@ -287,7 +287,8 @@ def sec_gallery(page, lang):
         return (f'<figure class="wall-card"><img src="{PATH}/assets/img/{i["f"]}" alt="{esc(i["alt_" + lang])}" '
                 f'width="{w}" height="{h}" loading="lazy">'
                 f'<figcaption class="proof-cap">{esc(i["cap_" + lang])}</figcaption></figure>')
-    cls = 'proof one' if len(g) == 1 else 'proof wall'
+    widest = max(i.get('w', 1200) for i in g)
+    cls = 'proof one' if len(g) == 1 else ('proof wall big' if widest >= 160 else 'proof wall')
     cells = ''.join(cell(i) for i in g)
     return (f'<section id="inside"><div class="wrap"><div class="sec-head"><h2>{esc(d["gallery_title"])}</h2><p>{esc(d["gallery_sub"])}</p></div>'
             f'<div class="{cls}">{cells}</div></div></section>')
