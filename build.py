@@ -284,13 +284,13 @@ def sec_gallery(page, lang):
     d = page[lang]
     def cell(i):
         w = i.get('w', 1200); h = i.get('h', 900)
-        style = 'border-radius:16px;border:1px solid var(--line);width:100%;height:auto'
+        style = 'border-radius:16px;width:100%;height:auto'
         if i.get('maxw'):
             style += f';max-width:{i["maxw"]}px'
         return (f'<figure style="margin:0"><img src="{PATH}/assets/img/{i["f"]}" alt="{esc(i["alt_" + lang])}" '
                 f'width="{w}" height="{h}" loading="lazy" style="{style}">'
                 f'<figcaption class="proof-cap">{esc(i["cap_" + lang])}</figcaption></figure>')
-    cls = 'proof one' if len(g) == 1 else 'proof'
+    cls = 'proof one' if len(g) == 1 else 'proof gallery'
     cells = ''.join(cell(i) for i in g)
     return (f'<section id="inside"><div class="wrap"><div class="sec-head"><h2>{esc(d["gallery_title"])}</h2><p>{esc(d["gallery_sub"])}</p></div>'
             f'<div class="{cls}">{cells}</div></div></section>')

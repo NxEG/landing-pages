@@ -291,3 +291,13 @@ html[dir="rtl"] h1 .hl,html[dir="rtl"] .stat b{background:none;-webkit-backgroun
   .site-foot{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
 }
 @media (max-width:560px){.brand-sub{display:none}.site-head .wrap{gap:10px}.brand{font-size:14.5px}}
+
+
+/* ---------- wallpaper sample gallery ---------- */
+.proof.gallery{grid-template-columns:repeat(2,1fr);gap:14px;align-items:stretch;max-width:760px;margin-inline:auto}
+.proof.gallery figure{background:#0b1020;border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:12px;margin:0;
+  display:flex;flex-direction:column;justify-content:center;min-height:250px}
+.proof.gallery img{border:0;border-radius:10px;display:block;margin:auto;background:#0b1020;
+  max-width:100%;max-height:210px;width:auto;height:auto}
+.proof.gallery .proof-cap{margin-top:10px;font-size:12.5px;line-height:1.5;color:#c7cedb;text-align:center}
+@media (min-width:900px){.proof.gallery{grid-template-columns:repeat(3,1fr)}}
