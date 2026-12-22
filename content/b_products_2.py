@@ -29,7 +29,7 @@ PAGES['kids-comics'] = {
         'cta': 'اطلب الباندل',
         'cta2': 'شوف القصص',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'ملفات رقمية تُرسل بعد تأكيد الطلب — بدون شحن ولا انتظار',
+        'guarantee': 'ملفات رقمية — التسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'الفرق بين قصة تُقرأ مرة وقصة تُطلب كل ليلة هو الرسم. الطفل يعلق بالصورة قبل الكلمة، ولهذا كل قصة في الباندل لها هوية بصرية مستقلة: لوحة ألوان مختلفة، وأسلوب خط مختلف، وشخصيات لها ملامح واضحة لا وجوه عامة.',
             'النصوص قصيرة الجمل، وكبيرة الخط، وتتجنب الكلمات التي تحتاج شرحًا. كل قصة تنتهي بفكرة واضحة، ومعظمها يحمل درسًا هادئًا في التعامل أو الشجاعة أو الصدق، بدون وعظ مباشر.',
@@ -83,7 +83,7 @@ PAGES['kids-comics'] = {
         },
         'meta_title': 'باندل قصص مصورة احترافية للأطفال — قابل للطباعة',
         'meta_desc': 'باندل قصص مصورة للأطفال بأساليب بصرية متنوعة ونصوص عربية بسيطة، بملفات PDF جاهزة للطباعة بمقاس A4 للبيت والفصل.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -104,7 +104,7 @@ PAGES['kids-comics'] = {
         'cta': 'Order the bundle',
         'cta2': 'See the stories',
         'cta_pending': 'Order and get the price',
-        'guarantee': 'Digital files sent after order confirmation — no shipping, no waiting',
+        'guarantee': 'Digital files — delivery is agreed with you before you pay',
         'intro': [
             'What separates a story read once from one demanded every night is the drawing. A child holds on to the picture before the word, so every story here has its own visual identity: a different palette, a different line, characters with real features instead of generic faces.',
             'The text runs in short sentences, in large type, avoiding words that need explaining. Each story lands on one clear idea, and most carry a quiet lesson about honesty, courage, sharing or standing on your own, without preaching.',
@@ -119,7 +119,7 @@ PAGES['kids-comics'] = {
             {'t': 'Works in a classroom', 'd': 'Print one copy per child, or use the stories for short class reading.'},
         ],
         'inside': {
-            'title': 'What is inside',
+            'title': 'What is being prepared',
             'sub': 'Stories covering different ages and interests in one bundle.',
             'items': [
                 'Stories for younger children, with short lines and large pictures',
@@ -158,7 +158,7 @@ PAGES['kids-comics'] = {
         },
         'meta_title': 'Illustrated children’s story bundle — print ready',
         'meta_desc': 'A bundle of illustrated Arabic stories for children in varied visual styles, with simple text and A4 print-ready PDFs for home and classroom.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }
@@ -180,7 +180,7 @@ PAGES['recipes-bundle'] = {
         'nav_what': 'ما تحصل عليه',
         'card_title': 'باكيدج كتب الوصفات والدايت',
         'card_desc': 'وصفات عالمية ودايت وطعام صحي في باكيدج واحد: مقادير واضحة، خطوات مرقمة، وقوائم تسوق جاهزة.',
-        'eyebrow': 'باكيدج وصفات · دايت وطعام صحي',
+        'eyebrow': 'باكيدج وصفات · قيد التجهيز',
         'h1': 'أقوى باكيدج كتب وصفات <span class="hl">ودايت وطعام صحي</span>',
         'sub': 'بدل ما تدور على وصفة في عشرين مكان، عندك باكيدج واحد فيه وصفات عالمية ووصفات دايت ووجبات صحية، بمقادير دقيقة وخطوات مرقمة وقوائم تسوق تجهز منها الأسبوع كله.',
         'bullets': [
@@ -188,10 +188,10 @@ PAGES['recipes-bundle'] = {
             'كل وصفة بمقادير دقيقة وخطوات مرقمة وزمن تحضير',
             'قوائم تسوق وقوائم وجبات أسبوعية جاهزة',
         ],
-        'cta': 'اطلب الباكيدج',
+        'cta': 'سجّل اهتمامك',
         'cta2': 'شوف المحتوى',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'ملفات رقمية تُرسل بعد تأكيد الطلب — بدون شحن ولا انتظار',
+        'guarantee': 'ملفات رقمية — التسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'الوصفة الناجحة ليست قائمة مكونات، بل تعليمات تُنفَّذ مرة واحدة بنتيجة ثابتة. لهذا كل وصفة هنا فيها المقدار بالجرام والكوب، والزمن، ودرجة الحرارة، والخطوة التي يفشل فيها معظم الناس مكتوبة صراحة.',
             'القسم الصحي مبني على استبدالات عملية لا على منع: ماذا تضع بدل السكر، وكيف تزيد البروتين في طبق عادي، وكيف تُشبع بدون سعرات زائدة. وقسم الدايت يشرح السعرات لكل وجبة بطريقة مفهومة لغير المتخصصين.',
@@ -207,8 +207,8 @@ PAGES['recipes-bundle'] = {
             {'t': 'مناسب للمبتدئ', 'd': 'مصطلحات الطبخ مشروحة، وكل وصفة تبدأ بمستوى المبتدئ ثم تتقدم.'},
         ],
         'inside': {
-            'title': 'إيه اللي جوه الباكيدج',
-            'sub': 'أقسام منفصلة تستخدمها كل واحدة في وقتها.',
+            'title': 'اللي بيتجهّز في الباكيدج',
+            'sub': 'المحتوى لسه بيتجهّز — دي الأقسام المخططة، بنبلّغك لما تخلص.',
             'items': [
                 'كتاب الوصفات العالمية: أطباق رئيسية ومقبلات وحلويات',
                 'كتاب الدايت: وجبات بسعرات محسوبة وبدائل ذكية',
@@ -227,10 +227,10 @@ PAGES['recipes-bundle'] = {
                 'مدرب أو أخصائي تغذية يريد مواد جاهزة لعملائه',
             ],
         },
-        'steps_title': 'كيف يصلك الباكيدج',
+        'steps_title': 'إزاي تتابع الباكيدج',
         'steps': [
-            {'t': 'اطلب', 'd': 'اضغط زر الطلب وأكمل الدفع، أو راسلنا لتأكيد الطلب.'},
-            {'t': 'استلم الملفات', 'd': 'تصل روابط الكتب إلى بريدك بعد تأكيد الطلب.'},
+            {'t': 'سجّل اهتمامك', 'd': 'راسلنا واذكر الباكيدج، ونحطك في قايمة الأولوية.'},
+            {'t': 'نبلّغك أول ما يجهز', 'd': 'الباكيدج لسه بيتجهّز، وبنبعتلك على نفس الإيميل لحظة ما يبقى جاهز للتسليم.'},
             {'t': 'اختر أسبوعك', 'd': 'ابدأ بجدول الوجبات الأسبوعي وقائمة التسوق المقابلة له.'},
             {'t': 'اطبخ وعدّل', 'd': 'استخدم البدائل المكتوبة لتعديل أي وصفة حسب المتوفر عندك.'},
         ],
@@ -239,7 +239,7 @@ PAGES['recipes-bundle'] = {
             {'q': 'هل الوصفات بمكونات متوفرة في السوق العربي؟', 'a': 'نعم، ومع كل مكون صعب يوجد بديل مكتوب بجانبه، ولهذا أضفنا دليل استبدال المكونات.'},
             {'q': 'هل قسم الدايت يحتاج حساب سعرات معقد؟', 'a': 'لا، السعرات مكتوبة لكل وجبة، والجدول الأسبوعي مجمع لك. من يريد دقة أعلى يجد تفصيل المكونات.'},
             {'q': 'هل الملفات قابلة للطباعة؟', 'a': 'نعم، مقاس A4. وتقدر تستخدمها على الهاتف أثناء الطبخ بدل الطباعة.'},
-            {'q': 'هل يوجد ضمان؟', 'a': 'المنتج رقمي، ولو واجهت مشكلة في التحميل أو ملف لا يفتح، راسلنا ونصلحه أو نعيد إرساله.'},
+            {'q': 'هل يوجد ضمان؟', 'a': 'المنتج رقمي. لو حصلت أي مشكلة بعد التسليم، راسلنا ونحلها أو نعيد الإرسال.'},
         ],
         'final': {
             'h': 'أسبوع طبخ جاهز من أول قائمة تسوق',
@@ -247,7 +247,7 @@ PAGES['recipes-bundle'] = {
         },
         'meta_title': 'باكيدج كتب وصفات عالمية ودايت وطعام صحي',
         'meta_desc': 'باكيدج كتب وصفات: أطباق عالمية ووصفات دايت بسعرات محسوبة وطعام صحي، بمقادير دقيقة وخطوات مرقمة وقوائم تسوق أسبوعية جاهزة.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -257,7 +257,7 @@ PAGES['recipes-bundle'] = {
         'nav_what': 'What you get',
         'card_title': 'Global recipes, diet and healthy food package',
         'card_desc': 'World recipes, diet meals and healthy food in one package: precise quantities, numbered steps and ready shopping lists.',
-        'eyebrow': 'Recipe package · diet and healthy',
+        'eyebrow': 'Recipe package · in progress',
         'h1': 'The strongest recipe package <span class="hl">for diet and healthy eating</span>',
         'sub': 'Instead of hunting one recipe across twenty places, you get one package with global dishes, diet recipes and healthy meals, with precise quantities, numbered steps and shopping lists that cover the week.',
         'bullets': [
@@ -265,10 +265,10 @@ PAGES['recipes-bundle'] = {
             'Every recipe with precise quantities, numbered steps and timing',
             'Weekly shopping lists and meal plans, ready to use',
         ],
-        'cta': 'Order the package',
+        'cta': 'Register interest',
         'cta2': 'See the contents',
         'cta_pending': 'Order and get the price',
-        'guarantee': 'Digital files sent after order confirmation — no shipping, no waiting',
+        'guarantee': 'Digital files — delivery is agreed with you before you pay',
         'intro': [
             'A recipe that works is not a list of ingredients, it is instructions that produce the same result twice. So every recipe here gives grams and cups, timing, temperature, and names the step most people get wrong.',
             'The healthy section is built on swaps, not bans: what to use instead of sugar, how to raise protein in an ordinary dish, how to feel full without extra calories. The diet section explains the calories per meal in plain language for non-specialists.',
@@ -284,8 +284,8 @@ PAGES['recipes-bundle'] = {
             {'t': 'Built for beginners', 'd': 'Cooking terms are explained, and every recipe starts at beginner level and builds.'},
         ],
         'inside': {
-            'title': 'What is inside',
-            'sub': 'Separate books, each used at its own moment.',
+            'title': 'What is being prepared',
+            'sub': 'Still being built — these are the planned sections. We will tell you when it is done.',
             'items': [
                 'World recipes: mains, starters and desserts',
                 'Diet book: meals with calculated calories and smart swaps',
@@ -304,10 +304,10 @@ PAGES['recipes-bundle'] = {
                 'Coaches and nutritionists who want ready material for clients',
             ],
         },
-        'steps_title': 'How the package reaches you',
+        'steps_title': 'How to follow the package',
         'steps': [
-            {'t': 'Order', 'd': 'Use the order button and pay, or email us to confirm.'},
-            {'t': 'Receive the files', 'd': 'The book links arrive in your inbox once the order is confirmed.'},
+            {'t': 'Register interest', 'd': 'Email us naming the package and we put you on the priority list.'},
+            {'t': 'We tell you when it is ready', 'd': 'The package is still being built; we email you the moment it is ready to deliver.'},
             {'t': 'Pick your week', 'd': 'Start with the weekly meal plan and the shopping list that matches it.'},
             {'t': 'Cook and adjust', 'd': 'Use the written swaps to adapt any recipe to what you have.'},
         ],
@@ -316,7 +316,7 @@ PAGES['recipes-bundle'] = {
             {'q': 'Are the ingredients available locally?', 'a': 'Yes, and every difficult ingredient has a substitute written next to it, which is why the substitution guide is included.'},
             {'q': 'Does the diet section need complex calorie maths?', 'a': 'No. Calories are stated per meal and the weekly plan is already totalled. Anyone wanting more precision finds the ingredient breakdown.'},
             {'q': 'Can the files be printed?', 'a': 'Yes, A4. You can also keep them on your phone while cooking instead of printing.'},
-            {'q': 'Is there any guarantee?', 'a': 'This is a digital product. If a download fails or a file will not open, email us and we fix it or resend it.'},
+            {'q': 'Is there any guarantee?', 'a': 'This is a digital product. If anything goes wrong after delivery, email us and we fix it or resend it.'},
         ],
         'final': {
             'h': 'A week of cooking from one shopping list',
@@ -324,7 +324,7 @@ PAGES['recipes-bundle'] = {
         },
         'meta_title': 'Global, diet and healthy recipe book package',
         'meta_desc': 'A recipe package with world dishes, diet recipes with calculated calories and healthy meals, precise quantities, numbered steps and ready weekly shopping lists.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }
@@ -357,7 +357,7 @@ PAGES['planners'] = {
         'cta': 'اطلب الباقة',
         'cta2': 'شوف المحتوى',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'ملفات رقمية تُرسل بعد تأكيد الطلب — بدون شحن ولا انتظار',
+        'guarantee': 'ملفات رقمية — التسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'المشكلة في البلانرز ليست نقص الصفحات، بل أن كل بلانر يعمل بمنطق مختلف، فتترك واحدًا بعد أسبوعين. هنا كل الصفحات تتبع نفس المنطق: هدف واحد للأسبوع، ثلاث أولويات لليوم، ومتابعة أسبوعية واحدة تجمع كل شيء.',
             'الملفات قابلة للطباعة وقابلة للكتابة على التابلت في نفس الوقت. تطبع الصفحات التي تستخدمها فقط، أو تفتح الملف على التابلت وتكتب بقلم.',
@@ -411,7 +411,7 @@ PAGES['planners'] = {
         },
         'meta_title': 'باكيدج بلانرز وجورنالز متكامل — قابل للطباعة',
         'meta_desc': 'باقة بلانرز وجورنالز تغطي اليوم والأسبوع والشهر: أهداف، ميزانية، عادات ومراجعة، بملفات A4 وA5 وLetter جاهزة للطباعة والتابلت.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -432,7 +432,7 @@ PAGES['planners'] = {
         'cta': 'Order the package',
         'cta2': 'See the contents',
         'cta_pending': 'Order and get the price',
-        'guarantee': 'Digital files sent after order confirmation — no shipping, no waiting',
+        'guarantee': 'Digital files — delivery is agreed with you before you pay',
         'intro': [
             'The problem with planners is not a shortage of pages, it is that each one works on a different logic, so you abandon it after two weeks. Here every page follows the same logic: one goal for the week, three priorities for the day, and a single weekly review that pulls it together.',
             'The files print and also accept handwriting on a tablet. Print only the pages you use, or open the file on a tablet and write with a stylus.',
@@ -487,7 +487,7 @@ PAGES['planners'] = {
         },
         'meta_title': 'Complete planner and journal package — print ready',
         'meta_desc': 'A planner and journal package covering day, week and month: goals, budget, habits and review, in A4, A5 and Letter files for print and tablet.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }

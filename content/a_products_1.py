@@ -44,7 +44,7 @@ PAGES['live-wallpapers'] = {
         'nav_what': 'ما تحصل عليه',
         'card_title': 'فولدر خلفيات لايف مدى الحياة',
         'card_desc': 'مجلد درايف كامل يتجدد أسبوعيًا: خلفيات 4K ثابتة ولايف للهاتف والكمبيوتر، برخصة استخدام تجاري.',
-        'eyebrow': 'وصول فوري · مدى الحياة',
+        'eyebrow': 'وصول مدى الحياة',
         'h1': 'فولدر خلفيات لايف <span class="hl">مدى الحياة</span>',
         'sub': 'بدل ما تدفع 4 دولارات على خلفية واحدة، ادفع مرة واحدة وافتح مجلد درايف كامل بيتجدد كل أسبوع — خلفيات 4K للهاتف والكمبيوتر والتابلت، وخلفيات لايف متحركة، ورخصة استخدام تجاري.',
         'bullets': [
@@ -55,7 +55,7 @@ PAGES['live-wallpapers'] = {
         'cta': 'اشترِ الآن',
         'cta2': 'شوف اللي جوه',
         'cta_pending': 'اطلب الآن',
-        'guarantee': 'دفع آمن عبر PayPal — رابط الوصول يصلك فور إتمام الدفع',
+        'guarantee': 'دفع آمن عبر PayPal — التسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'الفكرة بسيطة: أنت لا تشتري حزمة صور محدودة، أنت تشتري مقعدًا دائمًا في مكتبة تتوسع. كل تصميم ننشره على تيك توك أو يوتيوب يُضاف أولًا إلى هذا المجلد، وكل تحديث يصلك تلقائيًا لأنك داخل المجلد من الأساس.',
             'المجلد منظم بتصنيفات واضحة: طبيعة، مينيمال، سيارات، أنمي، إسلامي، ألعاب، مساحات، وحوش، وحروف — ومقاسات جاهزة لكل شاشة، فما تحتاج تقص أو تعدّل قبل ما تحطها.',
@@ -115,7 +115,7 @@ PAGES['live-wallpapers'] = {
         },
         'meta_title': 'فولدر خلفيات لايف مدى الحياة — خلفيات 4K متجددة',
         'meta_desc': 'وصول مدى الحياة لمجلد درايف متجدد: خلفيات 4K ثابتة ولايف للهاتف والكمبيوتر والتابلت، برخصة استخدام تجاري وتحديثات أسبوعية.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -196,7 +196,7 @@ PAGES['live-wallpapers'] = {
         },
         'meta_title': 'Lifetime live wallpaper vault — 4K, updated weekly',
         'meta_desc': 'Lifetime access to a growing Drive folder of 4K static and live wallpapers for phone, desktop and tablet, with a commercial licence and weekly updates.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }
@@ -229,7 +229,7 @@ PAGES['kids-interactive'] = {
         'cta': 'اطلب الباندل',
         'cta2': 'شوف المحتوى',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'ملفات رقمية تُرسل بعد تأكيد الطلب — بدون شحن ولا انتظار',
+        'guarantee': 'ملفات رقمية — التسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'الكتب دي مش أوراق عمل متناثرة. كل كتاب مبني حول هدف واحد واضح: الحرف، الرقم، الشكل، أو الكلمة، وبيوصله عبر قصة قصيرة ونشاط يلمسه الطفل بنفسه، ثم تدريب يثبّت اللي اتعلمه.',
             'التصميم مبني على مساحة بيضاء كافية وخط كبير واضح، لأن الطفل بيتشتت بسرعة لو الصفحة مليانة. والأنشطة متدرجة: صفحة سهلة تفتح الشهية، وصفحة أصعب شوية في النهاية.',
@@ -286,7 +286,7 @@ PAGES['kids-interactive'] = {
         },
         'meta_title': 'باندل كتب تفاعلية تعليمية للأطفال — جاهز للطباعة',
         'meta_desc': 'باندل كتب تعليمية تفاعلية للأطفال من 3 إلى 8 سنوات: حروف وأرقام وأشكال وكلمات، بأنشطة متنوعة ونسخة PDF جاهزة للطباعة بمقاس A4.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -307,7 +307,7 @@ PAGES['kids-interactive'] = {
         'cta': 'Order the bundle',
         'cta2': 'See the contents',
         'cta_pending': 'Order and get the price',
-        'guarantee': 'Digital files sent after order confirmation — no shipping, no waiting',
+        'guarantee': 'Digital files — delivery is agreed with you before you pay',
         'intro': [
             'These are not loose worksheets. Each book is built around one clear goal, a letter, a number, a shape or a word, and reaches it through a short story, an activity the child does with their own hands, and a short drill that fixes what was learned.',
             'The layout keeps generous white space and large type, because a crowded page loses a child in seconds. Activities climb gently: an easy page that builds appetite, a slightly harder one at the end.',
@@ -364,7 +364,7 @@ PAGES['kids-interactive'] = {
         },
         'meta_title': 'Interactive learning books for kids — print ready',
         'meta_desc': 'A bundle of interactive teaching books for ages 3 to 8: letters, numbers, shapes and first words, with hands-on activities and A4 print-ready PDFs.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }

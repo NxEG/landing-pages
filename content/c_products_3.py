@@ -28,7 +28,7 @@ PAGES['ai-prompts'] = {
         'cta': 'اطلب الباكيدج',
         'cta2': 'شوف المحتوى',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'ملفات رقمية تُرسل بعد تأكيد الطلب — بدون شحن ولا انتظار',
+        'guarantee': 'ملفات رقمية — التسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'البرومبت ليس كلمة سحرية، بل تعليمات مرتبة: الموضوع، والزاوية، والإضاءة، والعدسة، والملمس، وما يجب ألا يظهر. الباكيدج يعطيك الهيكل كاملًا، فتبدّل الموضوع فقط ويبقى الناتج ثابت الجودة.',
             'قسم الفيديو مبني على أشكال المحتوى القصير المنتشرة: لقطة افتتاحية، انتقال، مشهد متكرر، ونهاية تُغري بالمتابعة. كل شكل معه أمر جاهز وشرح لما يجعله يعمل.',
@@ -81,7 +81,7 @@ PAGES['ai-prompts'] = {
         },
         'meta_title': 'باكيدج برومبتات الذكاء الاصطناعي للصور والفيديو',
         'meta_desc': '٨٠ أمرًا جاهزًا للصور والفيديو والتعديل، بشرح عربي تحت كل أمر ودليل أدوات في ٤ ملفات PDF.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -101,7 +101,7 @@ PAGES['ai-prompts'] = {
         'cta': 'Order the package',
         'cta2': 'See the contents',
         'cta_pending': 'Order and get the price',
-        'guarantee': 'Digital files sent after order confirmation — no shipping, no waiting',
+        'guarantee': 'Digital files — delivery is agreed with you before you pay',
         'intro': [
             'A prompt is not a magic word, it is an ordered set of instructions: subject, angle, lighting, lens, texture, and what must not appear. The package gives you the full structure, so you swap the subject and the quality stays put.',
             'The video section is built on the short-form formats people actually watch: an opening hook, a transition, a repeating scene, and an ending that invites a follow. Each format comes with a ready prompt and an explanation of why it works.',
@@ -154,7 +154,7 @@ PAGES['ai-prompts'] = {
         },
         'meta_title': 'AI prompt package for images and short video',
         'meta_desc': '80 ready prompts for images, video and adjustments, with an Arabic explanation under each and a tool guide, in 4 PDF files.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }
@@ -187,7 +187,7 @@ PAGES['wall-art'] = {
         'cta': 'اشترِ الآن',
         'cta2': 'شوف المحتوى',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'دفع آمن عبر PayPal — رابط الوصول يصلك فور إتمام الدفع',
+        'guarantee': 'دفع آمن عبر PayPal — التسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'التصميم الجداري الجيد يعمل في مكانه: لوحة واحدة على حائط فارغ تغيّر إحساس الغرفة كلها. لهذا التصاميم هنا مبنية بألوان محدودة وتكوين هادئ، تصلح لغرفة نوم أو مكتب أو مدخل، ولا تصرخ في وجه من ينظر.',
             'كل تصميم يأتي بأكثر من مقاس ونسبة، فتقدر تأطره كما هو أو تطبعه على كانفس. والملفات مهيأة للطباعة بدقة كافية للتكبير دون تكسير.',
@@ -241,7 +241,7 @@ PAGES['wall-art'] = {
         },
         'meta_title': 'فولدر Wall Art متجدد مدى الحياة — تصاميم للطباعة',
         'meta_desc': 'وصول مدى الحياة لمجلد تصاميم جدارية متجدد بجودة طباعة عالية ومقاسات جاهزة للتأطير والكانفس، بدفعة واحدة.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -316,7 +316,7 @@ PAGES['wall-art'] = {
         },
         'meta_title': 'Lifetime wall art vault — print ready designs',
         'meta_desc': 'Lifetime access to a growing wall art folder with high resolution print files and frame-ready sizes for canvas and framing, in one payment.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }
@@ -349,7 +349,7 @@ PAGES['clipart'] = {
         'cta': 'اشترِ الآن',
         'cta2': 'شوف المحتوى',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'دفع آمن عبر PayPal — رابط الوصول يصلك فور إتمام الدفع',
+        'guarantee': 'دفع آمن عبر PayPal — التسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'الكليب آرت الجيد يوفّر وقتًا أكثر مما يوفّر مالًا: رسمة واحدة نظيفة تغني عن ساعة عمل في برنامج تصميم. لهذا الملفات هنا بخلفية شفافة تمامًا، وبخطوط نظيفة تصلح للتكبير دون أن تتكسر الحواف.',
             'المجلد منظم بتصنيفات تستخدمها فعلًا: رسومات تعليمية للفصول، وعناصر موسمية للأعياد والمواسم، وعناصر أعمال وتقارير، ورسومات أطفال وحيوانات. وكل تصنيف يتجدد مع الوقت.',
@@ -403,7 +403,7 @@ PAGES['clipart'] = {
         },
         'meta_title': 'فولدر كليب آرت متجدد مدى الحياة — PNG شفاف',
         'meta_desc': 'وصول مدى الحياة لمجلد كليب آرت متجدد بملفات PNG بخلفية شفافة ورخصة تجارية، للمعلمين والمصممين وأصحاب المتاجر.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -478,7 +478,7 @@ PAGES['clipart'] = {
         },
         'meta_title': 'Lifetime clip art vault — transparent PNG',
         'meta_desc': 'Lifetime access to a growing clip art folder with transparent PNG files and a commercial licence, for teachers, designers and shop owners.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }

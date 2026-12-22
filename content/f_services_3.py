@@ -82,7 +82,7 @@ PAGES['ebook-service'] = {
         },
         'meta_title': 'كتاب إلكتروني 50 صفحة بتصميم احترافي',
         'meta_desc': 'خدمة إنشاء كتاب إلكتروني من 50 صفحة: ترتيب المحتوى وتصميم داخلي وغلاف احترافي وملف PDF جاهز للطباعة والبيع.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -156,7 +156,7 @@ PAGES['ebook-service'] = {
         },
         'meta_title': '50-page ebook with a professional design',
         'meta_desc': 'An ebook creation service: 50 pages, content structuring, interior design, a professional cover and a PDF ready to print and sell.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }
@@ -244,7 +244,7 @@ PAGES['branding'] = {
         },
         'meta_title': 'براندينج وهوية كاملة لمطعم أو متجر',
         'meta_desc': 'خدمة هوية بصرية كاملة: شعار بنسخ متعددة، نظام ألوان وخطوط، منيو أو كتالوج، قوالب سوشيال، ودليل هوية.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -320,7 +320,7 @@ PAGES['branding'] = {
         },
         'meta_title': 'Full branding for a restaurant or shop',
         'meta_desc': 'A complete visual identity service: logo versions, colour and type system, menu or catalogue, social templates and a brand guide.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }

@@ -82,7 +82,7 @@ PAGES['custom-live-wallpaper'] = {
         },
         'meta_title': 'خلفية لايف مخصصة بصورتك وهويتك',
         'meta_desc': 'خدمة تصميم خلفية لايف مخصصة من صورتك أو اسمك أو شعارك، مع ملف فيديو للخلفية الحية ونسخة ثابتة ومراجعة وتعديلات.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -156,7 +156,7 @@ PAGES['custom-live-wallpaper'] = {
         },
         'meta_title': 'Custom live wallpaper from your photo',
         'meta_desc': 'A custom live wallpaper service built from your photo, name or logo, with a live video file, a high resolution still, a preview and included revisions.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }
@@ -293,7 +293,7 @@ PAGES['seo-service'] = {
         },
         'meta_title': 'خدمة SEO كاملة — ثلاث باقات بأسعار واضحة',
         'meta_desc': 'خدمة SEO متكاملة: إصلاح تقني، ومحتوى يستهدف كلمات لها طلب، وحملة روابط بكميات مكتوبة، في ثلاث باقات بأسعار واضحة.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -360,7 +360,7 @@ PAGES['seo-service'] = {
         },
         'meta_title': 'Complete SEO service — three packages, clear prices',
         'meta_desc': 'A complete SEO service: technical fixes, content targeting keywords with demand, and a link campaign with stated quantities, in three packages.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }
@@ -455,7 +455,7 @@ PAGES['backlinks'] = {
         },
         'meta_title': 'خدمة باكلينك متكاملة — روابط متنوعة بكميات واضحة',
         'meta_desc': 'خدمة بناء روابط خلفية متنوعة: أدلة وWeb 2.0 وWiki وروابط Redirect، بكمية متفق عليها ونشر متدرج وتقرير فهرسة.',
-        'foot_line': 'منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ على خطوات واضحة.',
+        'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
         'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
     },
     'en': {
@@ -532,7 +532,7 @@ PAGES['backlinks'] = {
         },
         'meta_title': 'Complete backlink service — varied links, clear quantities',
         'meta_desc': 'A backlink service with varied types: directories, Web 2.0, Wiki and redirect links, at an agreed quantity, with paced publishing and an indexing report.',
-        'foot_line': 'Digital products delivered instantly, and services delivered in clear steps.',
+        'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
         'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
     },
 }

@@ -145,6 +145,17 @@ def money(lang, item):
 PRICE_MODE = CAT.get('price_mode', 'live')
 PLACEHOLDER_CUR = {'ar': 'ريال', 'en': 'USD'}
 
+# One switch for every buy button: catalog.json -> "checkout".
+#   "open"   -> the PayPal button charges the price in catalog.json.
+#   "closed" -> no money can be taken: every CTA asks the buyer to message us,
+#               and the delivery details are agreed before anyone pays.
+CHECKOUT = CAT.get('checkout', 'closed')
+CLOSED_NOTE = {'ar': 'الطلب بالمراسلة دلوقتي — بنأكد التفاصيل وطريقة التسليم قبل أي دفع',
+               'en': 'Orders by email for now — details and delivery are agreed before any payment'}
+
+def checkout_open():
+    return CHECKOUT == 'open'
+
 def price_ready(item):
     if PRICE_MODE != 'live' or not item:
         return False
@@ -165,7 +176,7 @@ def buy_block(page, lang, compact=False):
     item = CAT['items'].get(page.get('price_key', ''), {})
     note = item.get('note_' + lang) or ''
     charge_note = ''
-    if price_ready(item):
+    if price_ready(item) and checkout_open():
         price = f'<div class="price"><b>{price_html(lang, item)}</b></div><div class="price-note">{esc(note)}</div>'
         form = paypal_form(page, lang, item['usd'], page[lang]['cta'])
         methods = '<div class="pay-methods">Visa \u00b7 Mastercard \u00b7 PayPal \u00b7 Apple Pay</div>'
@@ -177,9 +188,13 @@ def buy_block(page, lang, compact=False):
     else:
         pend_note = ('\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064a \u064a\u064f\u0624\u0643\u0651\u062f \u0642\u0628\u0644 \u0627\u0644\u062f\u0641\u0639' if lang == 'ar'
                      else 'The final price is confirmed before payment')
-        price = f'<div class="price price-pending"><b>{price_html(lang, item)}</b></div><div class="price-note">{esc(note or pend_note)}</div>'
+        cls = '' if price_ready(item) else ' price-pending'
+        shown_note = note or ('' if price_ready(item) else pend_note)
+        price = (f'<div class="price{cls}"><b>{price_html(lang, item)}</b></div>'
+                 f'<div class="price-note">{esc(shown_note)}</div>')
         form = ask_price_btn(page, lang, 'btn btn-mail btn-block')
         methods = ''
+        charge_note = f'<div class="charge-note">{esc(CLOSED_NOTE[lang])}</div>'
     return f'''<div class="buycard" id="buy">{price}{form}{charge_note}{methods}
 <div class="buy-note">{esc(page[lang]["guarantee"])}</div></div>'''
 
@@ -194,7 +209,7 @@ def sec_packages(page, lang):
         feats = ''.join(f'<li><span class="tick">\u2713</span><span>{esc(x)}</span></li>' for x in pd[p['key']]['items'])
         price_line = f'<div class="pkg-price"><b>{price_html(lang, p)}</b></div>'
         pkg_btn = (paypal_form(page, lang, p['usd'], pd[p['key']]['cta'], 'btn btn-pay')
-                   if price_ready(p) else ask_price_btn(page, lang, 'btn btn-pay'))
+                   if (price_ready(p) and checkout_open()) else ask_price_btn(page, lang, 'btn btn-pay'))
         cards.append(f'''<div class="pkg"><h3>{esc(pd[p['key']]['name'])}</h3>
 <p class="pkg-for">{esc(p['for_' + lang])}</p>{price_line}
 <ul class="pkg-list">{feats}</ul>
@@ -458,8 +473,8 @@ def render(page, lang, pages):
         buybar_html = ''
     else:
         _it = CAT['items'].get(page.get('price_key', ''), {})
-        _btn = (paypal_form(page, lang, _it['usd'], page[lang]['cta'], 'btn btn-pay') if price_ready(_it)
-                else ask_price_btn(page, lang, 'btn btn-pay'))
+        _btn = (paypal_form(page, lang, _it['usd'], page[lang]['cta'], 'btn btn-pay')
+                if (price_ready(_it) and checkout_open()) else ask_price_btn(page, lang, 'btn btn-pay'))
         buybar_html = f'<div class="buybar"><div class="p">{price_html(lang, _it)}</div>{_btn}</div>'
 
     copy_script = COPY_SCRIPT

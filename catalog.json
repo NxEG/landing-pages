@@ -3,6 +3,8 @@
   "site_base": "https://nxeg.github.io/landing-pages",
   "price_mode": "live",
   "price_mode_note": "live = show and charge the price below. placeholder = every price on all 34 pages renders as \"— ريال\" / \"— USD\" with data-price-placeholder and buy buttons fall back to email. One word here changes the whole site.",
+  "checkout": "closed",
+  "checkout_note": "closed = no PayPal button anywhere; every CTA asks the buyer to message us and delivery is agreed before any payment. Switch to \"open\" only when a verified delivery path exists.",
   "prices_source": "Set by Ahmed, Dec 20 2026 7:01 PM: \"حط اسعار مناسبة ... وباقي الاسعار حط المتوسط المناسب وعرض قوي\" + 7:02 PM \"كل الاسعار بالدولار في النسخة الانجليزية .. وبالريال في العربية\". SAR = USD x 3.75, enforced by build.py.",
   "items": {
     "live-wallpapers": {
