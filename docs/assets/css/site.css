@@ -308,3 +308,14 @@ html[dir="rtl"] h1 .hl,html[dir="rtl"] .stat b{background:none;-webkit-backgroun
 .proof.wall.big .wall-card{flex:0 0 auto;max-width:100%;padding:10px;border-radius:16px}
 .proof.wall.big img{max-width:100%;border-radius:10px}
 .proof.wall.big .proof-cap{max-width:280px;margin-inline:auto;font-size:12.5px;color:#c7cedb}
+
+/* reserved media slots — exact size, filled from the original image files */
+.media-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:4px}
+.media-slot{margin:0;border:2px dashed rgba(13,17,23,.16);border-radius:16px;
+  background:repeating-linear-gradient(135deg,#f8f9fc,#f8f9fc 10px,#f1f3f8 10px,#f1f3f8 20px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  color:#7b8598;font-size:13px;font-weight:600;min-height:110px;text-align:center;padding:8px}
+.media-slot .slot-dim{font-size:15px;font-weight:800;color:#5b6577;font-family:Inter,system-ui,sans-serif;letter-spacing:.02em}
+.media-note{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+.price-ph{font-variant-numeric:tabular-nums}
+@media(max-width:680px){.media-slots{grid-template-columns:1fr}}

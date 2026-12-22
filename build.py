@@ -137,14 +137,37 @@ def money(lang, item):
         txt = ('\u0645\u0646 ' if lang == 'ar' else 'From ') + txt
     return txt
 
+# ---------------------------------------------------------------- price slots
+# One switch for every price on the site: catalog.json -> "price_mode".
+#   "live"        -> the price in catalog.json is shown and charged.
+#   "placeholder" -> every price renders as "— ريال" / "— USD" with
+#                    data-price-placeholder, and buy buttons fall back to email.
+PRICE_MODE = CAT.get('price_mode', 'live')
+PLACEHOLDER_CUR = {'ar': 'ريال', 'en': 'USD'}
+
+def price_ready(item):
+    if PRICE_MODE != 'live' or not item:
+        return False
+    return item.get('usd') is not None and item.get('sar') is not None
+
+def price_html(lang, item):
+    key = 'sar' if lang == 'ar' else 'usd'
+    if price_ready(item):
+        return f'<span data-price="{key}">{esc(money(lang, item))}</span>'
+    return f'<span class="price-ph" data-price-placeholder="{key}">— {PLACEHOLDER_CUR[lang]}</span>'
+
+def ask_price_btn(page, lang, cls='btn btn-pay'):
+    subj = esc(('طلب: ' if lang == 'ar' else 'Order: ') + page[lang]['h1'].replace('\n', ' '))
+    label = page[lang].get('cta_pending') or ('اطلب السعر' if lang == 'ar' else 'Ask for the price')
+    return f'<a class="{cls}" href="mailto:{CAT["business"]}?subject={subj}">{esc(label)}</a>'
+
 def buy_block(page, lang, compact=False):
     item = CAT['items'].get(page.get('price_key', ''), {})
-    amount = item.get('usd')
     note = item.get('note_' + lang) or ''
     charge_note = ''
-    if amount:
-        price = f'<div class="price"><b>{esc(money(lang, item))}</b></div><div class="price-note">{esc(note)}</div>'
-        form = paypal_form(page, lang, amount, page[lang]['cta'])
+    if price_ready(item):
+        price = f'<div class="price"><b>{price_html(lang, item)}</b></div><div class="price-note">{esc(note)}</div>'
+        form = paypal_form(page, lang, item['usd'], page[lang]['cta'])
         methods = '<div class="pay-methods">Visa \u00b7 Mastercard \u00b7 PayPal \u00b7 Apple Pay</div>'
         if lang == 'ar':
             charge_note = ('<div class="charge-note">\u064a\u064f\u062d\u0635\u0651\u0644 \u0627\u0644\u0645\u0628\u0644\u063a '
@@ -152,11 +175,10 @@ def buy_block(page, lang, compact=False):
                            '\u0645\u0627 \u064a\u0639\u0627\u062f\u0644 ' + f'{item["sar"]:,}' + ' \u0631.\u0633 '
                            '\u0628\u0633\u0639\u0631 3.75</div>')
     else:
-        pend = '\u0627\u0644\u0633\u0639\u0631 \u0639\u0646\u062f \u0627\u0644\u0637\u0644\u0628' if lang == 'ar' else 'Price on request'
-        price = f'<div class="price price-pending"><b>{pend}</b></div>'
-        subj = esc(('\u0637\u0644\u0628: ' if lang == 'ar' else 'Order: ') + page[lang]['h1'].replace('\n', ' '))
-        form = (f'<a class="btn btn-mail btn-block" href="mailto:{CAT["business"]}?subject={subj}">'
-                f'{esc(page[lang]["cta_pending"])}</a>')
+        pend_note = ('\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064a \u064a\u064f\u0624\u0643\u0651\u062f \u0642\u0628\u0644 \u0627\u0644\u062f\u0641\u0639' if lang == 'ar'
+                     else 'The final price is confirmed before payment')
+        price = f'<div class="price price-pending"><b>{price_html(lang, item)}</b></div><div class="price-note">{esc(note or pend_note)}</div>'
+        form = ask_price_btn(page, lang, 'btn btn-mail btn-block')
         methods = ''
     return f'''<div class="buycard" id="buy">{price}{form}{charge_note}{methods}
 <div class="buy-note">{esc(page[lang]["guarantee"])}</div></div>'''
@@ -170,12 +192,13 @@ def sec_packages(page, lang):
     cards = []
     for p in pk:
         feats = ''.join(f'<li><span class="tick">\u2713</span><span>{esc(x)}</span></li>' for x in pd[p['key']]['items'])
-        price_line = (f'<div class="pkg-price"><b>{p["sar"]:,} \u0631.\u0633</b></div>' if lang == 'ar'
-                      else f'<div class="pkg-price"><b>${p["usd"]:,}</b></div>')
+        price_line = f'<div class="pkg-price"><b>{price_html(lang, p)}</b></div>'
+        pkg_btn = (paypal_form(page, lang, p['usd'], pd[p['key']]['cta'], 'btn btn-pay')
+                   if price_ready(p) else ask_price_btn(page, lang, 'btn btn-pay'))
         cards.append(f'''<div class="pkg"><h3>{esc(pd[p['key']]['name'])}</h3>
 <p class="pkg-for">{esc(p['for_' + lang])}</p>{price_line}
 <ul class="pkg-list">{feats}</ul>
-{paypal_form(page, lang, p['usd'], pd[p['key']]['cta'], 'btn btn-pay')}</div>''')
+{pkg_btn}</div>''')
     return (f'<section class="sec-surface" id="packages"><div class="wrap"><div class="sec-head center">'
             f'<h2>{esc(pd["title"])}</h2><p>{esc(pd["sub"])}</p></div>'
             f'<div class="pkgs">{"".join(cards)}</div>'
@@ -249,7 +272,7 @@ def sec_faq(page, lang):
     d = page[lang]
     if 'faq' not in d:
         return ''
-    items = ''.join(f'<details class="faq-item"><summary>{esc(q["q"])}</summary><div class="a">{esc(q["a"])}</div></details>'
+    items = ''.join(f'<details class="faq-item" open><summary>{esc(q["q"])}</summary><div class="a">{esc(q["a"])}</div></details>'
                     for q in d['faq'])
     return (f'<section id="faq" class="sec-surface"><div class="wrap"><div class="sec-head"><h2>{esc(d["faq_title"])}</h2></div>'
             f'<div class="faq">{items}</div></div></section>')
@@ -345,14 +368,43 @@ def art_block(page, lang):
     svg = art_svg(page['slug'], page['accent'], page['accent2'], page.get('art', 'blob'))
     return f'<div class="hero-art"><div class="art">{svg}</div></div>'
 
+MEDIA_SLOTS = {'product': (1200, 900, 3), 'service': (1200, 800, 3)}
+
+def sec_media(page, lang):
+    """Reserved image slots at exact native size, for pages with no real image yet."""
+    if page.get('proof_images') or page.get('gallery'):
+        return ''
+    spec = MEDIA_SLOTS.get(page['kind'])
+    if not spec:
+        return ''
+    w, h, n = spec
+    if lang == 'ar':
+        title = 'صور من داخل المنتج' if page['kind'] == 'product' else 'أمثلة من شغلنا'
+        sub = 'كل صورة لها مكانها بمقاسها الأصلي — تُضاف هنا بدون قص ولا تكبير.'
+        note = f'أماكن محجوزة — <span dir="ltr">{w}×{h}</span> بكسل لكل صورة'
+        lbl = 'صورة'
+    else:
+        title = 'Inside the product' if page['kind'] == 'product' else 'Examples of our work'
+        sub = 'Every image has a reserved slot at its exact size — added here uncropped and unscaled.'
+        note = f'Reserved slots — <span dir="ltr">{w} × {h}</span> px each'
+        lbl = 'Image'
+    cells = ''.join(
+        f'<figure class="media-slot" data-media-slot="{page["slug"]}-{i+1}" data-w="{w}" data-h="{h}" style="aspect-ratio:{w}/{h}">'
+        f'<span class="slot-dim" dir="ltr">{w} × {h}</span><span class="slot-lbl">{lbl} {i+1}</span></figure>'
+        for i in range(n))
+    return (f'<section id="media"><div class="wrap"><div class="sec-head"><h2>{esc(title)}</h2><p>{esc(sub)}</p></div>'
+            f'<div class="media-slots">{cells}</div>'
+            f'<p class="media-note">{note}</p></div></section>')
+
 ORDER = {
-    1: ['intro', 'gallery', 'code', 'features', 'stats', 'inside', 'proof', 'quote', 'packages', 'forwhom', 'steps', 'faq', 'related', 'final'],
-    2: ['intro', 'code', 'inside', 'stats', 'features', 'proof', 'quote', 'steps', 'packages', 'forwhom', 'faq', 'related', 'final'],
-    3: ['features', 'intro', 'code', 'stats', 'proof', 'quote', 'packages', 'steps', 'inside', 'forwhom', 'faq', 'related', 'final'],
+    1: ['intro', 'gallery', 'media', 'code', 'features', 'stats', 'inside', 'proof', 'quote', 'packages', 'forwhom', 'steps', 'faq', 'related', 'final'],
+    2: ['intro', 'media', 'code', 'inside', 'stats', 'features', 'proof', 'quote', 'steps', 'packages', 'forwhom', 'faq', 'related', 'final'],
+    3: ['features', 'intro', 'media', 'code', 'stats', 'proof', 'quote', 'packages', 'steps', 'inside', 'forwhom', 'faq', 'related', 'final'],
 }
 FUNCS = {'intro': sec_intro, 'features': sec_features, 'inside': sec_inside, 'forwhom': sec_forwhom,
          'steps': sec_steps, 'faq': sec_faq, 'stats': sec_stats, 'quote': sec_quote,
-         'proof': sec_proof, 'gallery': sec_gallery, 'final': sec_final, 'packages': sec_packages, 'code': sec_code}
+         'proof': sec_proof, 'gallery': sec_gallery, 'media': sec_media, 'final': sec_final,
+         'packages': sec_packages, 'code': sec_code}
 
 COPY_SCRIPT = r'''<script>
 document.querySelectorAll('.copy-btn').forEach(function(b){b.addEventListener('click',function(){
@@ -390,7 +442,7 @@ def render(page, lang, pages):
 
     item = CAT['items'].get(page.get('price_key', ''), {})
     ld_offers = ''
-    if item.get('usd'):
+    if price_ready(item):
         _cur = 'SAR' if lang == 'ar' else 'USD'
         _pr = item['sar'] if lang == 'ar' else item['usd']
         ld_offers = (f',"offers":{{"@type":"Offer","price":"{_pr}","priceCurrency":"{_cur}",'
@@ -406,8 +458,9 @@ def render(page, lang, pages):
         buybar_html = ''
     else:
         _it = CAT['items'].get(page.get('price_key', ''), {})
-        buybar_html = (f'<div class="buybar"><div class="p">{esc(money(lang, _it))}</div>'
-                       + paypal_form(page, lang, _it['usd'], page[lang]['cta'], 'btn btn-pay') + '</div>')
+        _btn = (paypal_form(page, lang, _it['usd'], page[lang]['cta'], 'btn btn-pay') if price_ready(_it)
+                else ask_price_btn(page, lang, 'btn btn-pay'))
+        buybar_html = f'<div class="buybar"><div class="p">{price_html(lang, _it)}</div>{_btn}</div>'
 
     copy_script = COPY_SCRIPT
     return f'''<!doctype html>
@@ -419,7 +472,7 @@ def render(page, lang, pages):
 <meta name="description" content="{esc(d["meta_desc"])}">
 <link rel="canonical" href="{canon}">
 <link rel="alternate" hreflang="ar" href="{alt_ar}">
-{f'<link rel="alternate" hreflang="en" href="{alt_en}">' if page['langs'] != ['ar'] else ''}
+{f'<link rel="alternate" hreflang="en" href="{alt_en}">' + f'<link rel="alternate" hreflang="x-default" href="{alt_ar}">' if page['langs'] != ['ar'] else ''}
 <meta property="og:type" content="website">
 <meta property="og:title" content="{esc(d["meta_title"])}">
 <meta property="og:description" content="{esc(d["meta_desc"])}">
@@ -464,7 +517,7 @@ def render_hub(pages):
         svg = art_svg(slug, p['accent'], p['accent2'], p.get('art', 'blob'))
         links = f'<a href="{PATH}{p["path"]}">عربي</a><a href="{PATH}{p["path"]}en/">English</a>'
         _it = CAT['items'].get(p.get('price_key', ''), {})
-        price = money('ar', _it) if _it.get('usd') else ''
+        price = money('ar', _it) if price_ready(_it) else ''
         cards.append(f'''<article class="hub-card" data-group="{p["kind"]}">
   <div class="thumb">{svg}</div>
   <span class="k">{esc(ar["kind_label"])}{' · ' + esc(price) if price else ''}</span>
