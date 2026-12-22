@@ -167,9 +167,14 @@ def price_html(lang, item):
         return f'<span data-price="{key}">{esc(money(lang, item))}</span>'
     return f'<span class="price-ph" data-price-placeholder="{key}">— {PLACEHOLDER_CUR[lang]}</span>'
 
+CLOSED_LABEL = {'ar': 'اطلب — وبنأكد التفاصيل', 'en': 'Order — details confirmed first'}
+
 def ask_price_btn(page, lang, cls='btn btn-pay'):
     subj = esc(('طلب: ' if lang == 'ar' else 'Order: ') + page[lang]['h1'].replace('\n', ' '))
-    label = page[lang].get('cta_pending') or ('اطلب السعر' if lang == 'ar' else 'Ask for the price')
+    if not checkout_open():
+        label = CLOSED_LABEL[lang]
+    else:
+        label = page[lang].get('cta_pending') or ('اطلب السعر' if lang == 'ar' else 'Ask for the price')
     return f'<a class="{cls}" href="mailto:{CAT["business"]}?subject={subj}">{esc(label)}</a>'
 
 def buy_block(page, lang, compact=False):
