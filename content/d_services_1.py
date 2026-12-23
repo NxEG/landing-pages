@@ -83,7 +83,7 @@ PAGES['custom-live-wallpaper'] = {
         'meta_title': 'خلفية لايف مخصصة بصورتك وهويتك',
         'meta_desc': 'خدمة تصميم خلفية لايف مخصصة من صورتك أو اسمك أو شعارك، مع ملف فيديو للخلفية الحية ونسخة ثابتة ومراجعة وتعديلات.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Service',
@@ -157,7 +157,7 @@ PAGES['custom-live-wallpaper'] = {
         'meta_title': 'Custom live wallpaper from your photo',
         'meta_desc': 'A custom live wallpaper service built from your photo, name or logo, with a live video file, a high resolution still, a preview and included revisions.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -185,7 +185,7 @@ PAGES['seo-service'] = {
         'ar': {
             'title': 'ثلاث باقات واضحة',
             'sub': 'كل باقة تذكر ما تشمله وما لا تشمله. تختار على أساس حالة موقعك، لا على أساس الميزانية وحدها.',
-            'fx_note': 'الأسعار بالريال السعودي. الدفع عبر PayPal بالدولار لأن PayPal لا يدعم الريال، ويُحصَّل ما يعادل سعر الباقة.',
+            'fx_note': 'الأسعار بالريال. التحصيل بيتم بالدولار، والمبلغ بالريال تقريبي بحساب 3.75.',
             'founding': {'name': 'باقة التأسيس', 'cta': 'ادفع الباقة', 'items': [
                 'السيو التقني: Robots وخريطة الموقع والعناوين H1 وH2',
                 'عناوين وأوصاف متوافقة مع معايير السيو',
@@ -208,7 +208,7 @@ PAGES['seo-service'] = {
         'en': {
             'title': 'Three clear packages',
             'sub': 'Each package states what it includes and what it does not. You choose by the state of your site, not by budget alone.',
-            'fx_note': 'Prices are shown in Saudi riyals on the Arabic page. PayPal charges the dollar amount shown here, because PayPal does not support SAR.',
+            'fx_note': 'Prices on the Arabic pages are in riyals. Payment is charged in USD, so riyal amounts are approximations at 3.75.',
             'founding': {'name': 'Foundation', 'cta': 'Pay for this package', 'items': [
                 'Technical SEO: robots, sitemap, H1 and H2 structure',
                 'Titles and descriptions built to search standards',
@@ -284,7 +284,7 @@ PAGES['seo-service'] = {
             {'q': 'هل تضمنون الترتيب الأول؟', 'a': 'لا. لا أحد يضمن ترتيبًا محددًا في محرك بحث لا يملكه. ما نلتزم به هو ما كُتب في الباقة: عدد المقالات والروابط والإصلاحات، وننفذه.'},
             {'q': 'كم يستغرق ظهور النتيجة؟', 'a': 'الإصلاح التقني يظهر أثره في أسابيع. المحتوى والروابط تحتاج شهورًا، والسرعة تعتمد على عمر الموقع وقوة المنافسين.'},
             {'q': 'ما الفرق بين الباقات الثلاث؟', 'a': 'التأسيس يصلح ما يمنع الفهرسة. النمو يضيف محتوى وحملة روابط متوسطة. الهيمنة تضيف جيست بوست ومقالات أطول وحملة روابط أكبر.'},
-            {'q': 'هل الدفع بالريال أم بالدولار؟', 'a': 'السعر معروض بالريال. PayPal لا يدعم الدفع بالريال، فيُحصَّل ما يعادل السعر بالدولار عند الدفع.'},
+            {'q': 'هل الدفع بالريال أم بالدولار؟', 'a': 'السعر معروض بالريال. التحصيل بيتم بالدولار، والمبلغ بالريال تقريبي بحساب 3.75.'},
             {'q': 'هل تعملون على مواقع بلغات أخرى؟', 'a': 'نعم، الشرط أن يكون المحتوى بلغة تخدم جمهورك. التحليل والتنفيذ يعملان على العربية والإنجليزية.'},
         ],
         'final': {
@@ -294,7 +294,7 @@ PAGES['seo-service'] = {
         'meta_title': 'خدمة SEO كاملة — ثلاث باقات بأسعار واضحة',
         'meta_desc': 'خدمة SEO متكاملة: إصلاح تقني، ومحتوى يستهدف كلمات لها طلب، وحملة روابط بكميات مكتوبة، في ثلاث باقات بأسعار واضحة.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Service',
@@ -351,7 +351,7 @@ PAGES['seo-service'] = {
             {'q': 'Do you guarantee first place?', 'a': 'No. Nobody can guarantee a position in a search engine they do not own. We commit to what the package states: the articles, links and fixes, and we deliver them.'},
             {'q': 'How long until results?', 'a': 'Technical fixes show within weeks. Content and links take months, and speed depends on the site’s age and the strength of competitors.'},
             {'q': 'What separates the three packages?', 'a': 'Foundation fixes what blocks indexing. Growth adds content and a mid-size link campaign. Dominance adds guest posts, longer articles and a larger campaign.'},
-            {'q': 'Is payment in riyals or dollars?', 'a': 'The Arabic page shows the price in riyals. PayPal does not support SAR, so it charges the dollar equivalent shown here.'},
+            {'q': 'Is payment in riyals or dollars?', 'a': 'The Arabic page shows the price in riyals. Payment is charged in USD, so the riyal amount is an approximation at 3.75.'},
             {'q': 'Do you work on other languages?', 'a': 'Yes, as long as the content serves your audience. Analysis and execution work in Arabic and English.'},
         ],
         'final': {
@@ -361,7 +361,7 @@ PAGES['seo-service'] = {
         'meta_title': 'Complete SEO service — three packages, clear prices',
         'meta_desc': 'A complete SEO service: technical fixes, content targeting keywords with demand, and a link campaign with stated quantities, in three packages.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -456,7 +456,7 @@ PAGES['backlinks'] = {
         'meta_title': 'خدمة باكلينك متكاملة — روابط متنوعة بكميات واضحة',
         'meta_desc': 'خدمة بناء روابط خلفية متنوعة: أدلة وWeb 2.0 وWiki وروابط Redirect، بكمية متفق عليها ونشر متدرج وتقرير فهرسة.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Service',
@@ -533,6 +533,6 @@ PAGES['backlinks'] = {
         'meta_title': 'Complete backlink service — varied links, clear quantities',
         'meta_desc': 'A backlink service with varied types: directories, Web 2.0, Wiki and redirect links, at an agreed quantity, with paced publishing and an indexing report.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }

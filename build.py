@@ -127,6 +127,9 @@ def paypal_form(page, lang, amount, label, cls='btn-pay', currency='USD'):
 </form>'''
 
 def money(lang, item):
+    # The Arabic page prices in riyals and the English page in dollars, as Ahmed set it.
+    # The riyal amount is an approximation of the dollar charge, and price_html says so
+    # in one line next to it.
     if lang == 'ar':
         v = item['sar']
         txt = f"{v:,} \u0631.\u0633"
@@ -161,47 +164,77 @@ def price_ready(item):
         return False
     return item.get('usd') is not None and item.get('sar') is not None
 
-def price_html(lang, item):
+APPROX_NOTE = {'ar': 'التحصيل بيتم بالدولار، والمبلغ بالريال تقريبي',
+               'en': 'charged in USD'}
+
+
+def price_html(lang, item, approx=True):
+    # Arabic page: the riyal price is the primary price, with one small line saying the
+    # charge is in USD and the riyal amount is approximate. English page: dollars.
     key = 'sar' if lang == 'ar' else 'usd'
     if price_ready(item):
-        return f'<span data-price="{key}">{esc(money(lang, item))}</span>'
+        out = f'<span data-price="{key}">{esc(money(lang, item))}</span>'
+        if lang == 'ar' and approx:
+            out += (' <span class="fx-approx" data-price-note="usd">'
+                    + esc(APPROX_NOTE['ar']) + '</span>')
+        return out
     return f'<span class="price-ph" data-price-placeholder="{key}">— {PLACEHOLDER_CUR[lang]}</span>'
 
 CLOSED_LABEL = {'ar': 'اطلب — وبنأكد التفاصيل', 'en': 'Order — details confirmed first'}
+LINK_NOTE = {'ar': 'الدفع بيتم على صفحة الدفع الرسمية — والتفاصيل والتسليم موضحين قبل الدفع',
+             'en': 'Payment is on the official checkout page — details and delivery are shown before you pay'}
 
 def ask_price_btn(page, lang, cls='btn btn-pay'):
-    subj = esc(('طلب: ' if lang == 'ar' else 'Order: ') + page[lang]['h1'].replace('\n', ' '))
+    _h1 = re.sub(r'<[^>]+>', '', page[lang]['h1']).replace('\n', ' ')
+    subj = esc(('طلب: ' if lang == 'ar' else 'Order: ') + ' '.join(_h1.split()))
     if not checkout_open():
         label = CLOSED_LABEL[lang]
     else:
         label = page[lang].get('cta_pending') or ('اطلب السعر' if lang == 'ar' else 'Ask for the price')
     return f'<a class="{cls}" href="mailto:{CAT["business"]}?subject={subj}">{esc(label)}</a>'
 
+def payment_link_for(item):
+    # Per-product checkout link from catalog.json -> items[<key>].payment_link.
+    # Empty means the product has no checkout: the page keeps the closed CTA.
+    return (item or {}).get('payment_link', '').strip()
+
+
+def buy_button(page, lang, item, cls='btn btn-pay'):
+    link = payment_link_for(item)
+    if link:
+        return (f'<a class="{cls}" href="{esc(link)}" target="_blank" rel="noopener">'
+                f'{esc(page[lang]["cta"])}</a>')
+    if price_ready(item) and checkout_open():
+        return paypal_form(page, lang, item['usd'], page[lang]['cta'], cls)
+    return ask_price_btn(page, lang, cls)
+
+
 def buy_block(page, lang, compact=False):
     item = CAT['items'].get(page.get('price_key', ''), {})
     note = item.get('note_' + lang) or ''
-    charge_note = ''
-    if price_ready(item) and checkout_open():
-        price = f'<div class="price"><b>{price_html(lang, item)}</b></div><div class="price-note">{esc(note)}</div>'
-        form = paypal_form(page, lang, item['usd'], page[lang]['cta'])
+    link = payment_link_for(item)
+    pend_note = ('\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064a \u064a\u064f\u0624\u0643\u0651\u062f \u0642\u0628\u0644 \u0627\u0644\u062f\u0641\u0639' if lang == 'ar'
+                 else 'The final price is confirmed before payment')
+    cls = '' if price_ready(item) else ' price-pending'
+    shown_note = note or ('' if price_ready(item) else pend_note)
+    price = (f'<div class="price{cls}"><b>{price_html(lang, item)}</b></div>'
+             f'<div class="price-note">{esc(shown_note)}</div>')
+    if link:
+        form = buy_button(page, lang, item, 'btn btn-pay btn-block')
+        methods = ''
+        charge_note = f'<div class="charge-note">{esc(LINK_NOTE[lang])}</div>'
+    elif price_ready(item) and checkout_open():
+        # legacy single-switch PayPal path: unused while catalog "checkout" is closed
+        form = buy_button(page, lang, item, 'btn btn-pay')
         methods = '<div class="pay-methods">Visa \u00b7 Mastercard \u00b7 PayPal \u00b7 Apple Pay</div>'
-        if lang == 'ar':
-            charge_note = ('<div class="charge-note">\u064a\u064f\u062d\u0635\u0651\u0644 \u0627\u0644\u0645\u0628\u0644\u063a '
-                           '\u0628\u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0639\u0628\u0631 PayPal \u2014 '
-                           '\u0645\u0627 \u064a\u0639\u0627\u062f\u0644 ' + f'{item["sar"]:,}' + ' \u0631.\u0633 '
-                           '\u0628\u0633\u0639\u0631 3.75</div>')
+        charge_note = ''
     else:
-        pend_note = ('\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064a \u064a\u064f\u0624\u0643\u0651\u062f \u0642\u0628\u0644 \u0627\u0644\u062f\u0641\u0639' if lang == 'ar'
-                     else 'The final price is confirmed before payment')
-        cls = '' if price_ready(item) else ' price-pending'
-        shown_note = note or ('' if price_ready(item) else pend_note)
-        price = (f'<div class="price{cls}"><b>{price_html(lang, item)}</b></div>'
-                 f'<div class="price-note">{esc(shown_note)}</div>')
         form = ask_price_btn(page, lang, 'btn btn-mail btn-block')
         methods = ''
         charge_note = f'<div class="charge-note">{esc(CLOSED_NOTE[lang])}</div>'
     return f'''<div class="buycard" id="buy">{price}{form}{charge_note}{methods}
 <div class="buy-note">{esc(page[lang]["guarantee"])}</div></div>'''
+
 
 def sec_packages(page, lang):
     item = CAT['items'].get(page.get('price_key', ''), {})
@@ -212,7 +245,7 @@ def sec_packages(page, lang):
     cards = []
     for p in pk:
         feats = ''.join(f'<li><span class="tick">\u2713</span><span>{esc(x)}</span></li>' for x in pd[p['key']]['items'])
-        price_line = f'<div class="pkg-price"><b>{price_html(lang, p)}</b></div>'
+        price_line = f'<div class="pkg-price"><b>{price_html(lang, p, approx=False)}</b></div>'
         pkg_btn = (paypal_form(page, lang, p['usd'], pd[p['key']]['cta'], 'btn btn-pay')
                    if (price_ready(p) and checkout_open()) else ask_price_btn(page, lang, 'btn btn-pay'))
         cards.append(f'''<div class="pkg"><h3>{esc(pd[p['key']]['name'])}</h3>
@@ -478,9 +511,8 @@ def render(page, lang, pages):
         buybar_html = ''
     else:
         _it = CAT['items'].get(page.get('price_key', ''), {})
-        _btn = (paypal_form(page, lang, _it['usd'], page[lang]['cta'], 'btn btn-pay')
-                if (price_ready(_it) and checkout_open()) else ask_price_btn(page, lang, 'btn btn-pay'))
-        buybar_html = f'<div class="buybar"><div class="p">{price_html(lang, _it)}</div>{_btn}</div>'
+        _btn = buy_button(page, lang, _it, 'btn btn-pay')
+        buybar_html = f'<div class="buybar"><div class="p">{price_html(lang, _it, approx=False)}</div>{_btn}</div>'
 
     copy_script = COPY_SCRIPT
     return f'''<!doctype html>
@@ -576,10 +608,10 @@ def render_hub(pages):
 <header class="hub-hero"><div class="wrap">
   <span class="eyebrow">كل شيء في مكان واحد</span>
   <h1 style="font-size:clamp(30px,4.4vw,50px)">صفحات بيع <span class="hl">جاهزة</span> لكل منتج وخدمة</h1>
-  <p class="sub">منتجات رقمية تُسلَّم فورًا، وخدمات تُنفَّذ بخطوات واضحة. كل صفحة مستقلة بنصها وبنيتها، وبنسختين عربي وإنجليزي — إلا عرضي اليوم الوطني فبالعربي فقط.</p>
+  <p class="sub">منتجات رقمية بملفات جاهزة، وخدمات تُنفَّذ بخطوات واضحة. كل صفحة مستقلة بنصها وبنيتها، وبنسختين عربي وإنجليزي — إلا عرضي اليوم الوطني فبالعربي فقط.</p>
 </div></header>
 <section id="products" style="padding-top:36px"><div class="wrap">
-  <div class="sec-head"><h2>المنتجات</h2><p>منتجات رقمية بوصول فوري أو مدى الحياة.</p></div>
+  <div class="sec-head"><h2>المنتجات</h2><p>منتجات رقمية بوصول مدى الحياة.</p></div>
   <div class="hub-grid">{''.join(cards[:8])}</div>
 </div></section>
 <section id="services" class="sec-surface"><div class="wrap">

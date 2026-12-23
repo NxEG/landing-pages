@@ -84,7 +84,7 @@ PAGES['kids-comics'] = {
         'meta_title': 'باندل قصص مصورة احترافية للأطفال — قابل للطباعة',
         'meta_desc': 'باندل قصص مصورة للأطفال بأساليب بصرية متنوعة ونصوص عربية بسيطة، بملفات PDF جاهزة للطباعة بمقاس A4 للبيت والفصل.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Digital product',
@@ -159,7 +159,7 @@ PAGES['kids-comics'] = {
         'meta_title': 'Illustrated children’s story bundle — print ready',
         'meta_desc': 'A bundle of illustrated Arabic stories for children in varied visual styles, with simple text and A4 print-ready PDFs for home and classroom.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -248,7 +248,7 @@ PAGES['recipes-bundle'] = {
         'meta_title': 'باكيدج كتب وصفات عالمية ودايت وطعام صحي',
         'meta_desc': 'باكيدج كتب وصفات: أطباق عالمية ووصفات دايت بسعرات محسوبة وطعام صحي، بمقادير دقيقة وخطوات مرقمة وقوائم تسوق أسبوعية جاهزة.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Digital product',
@@ -325,7 +325,7 @@ PAGES['recipes-bundle'] = {
         'meta_title': 'Global, diet and healthy recipe book package',
         'meta_desc': 'A recipe package with world dishes, diet recipes with calculated calories and healthy meals, precise quantities, numbered steps and ready weekly shopping lists.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -412,7 +412,7 @@ PAGES['planners'] = {
         'meta_title': 'باكيدج بلانرز وجورنالز متكامل — قابل للطباعة',
         'meta_desc': 'باقة بلانرز وجورنالز تغطي اليوم والأسبوع والشهر: أهداف، ميزانية، عادات ومراجعة، بملفات A4 وA5 وLetter جاهزة للطباعة والتابلت.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Digital product',
@@ -488,6 +488,6 @@ PAGES['planners'] = {
         'meta_title': 'Complete planner and journal package — print ready',
         'meta_desc': 'A planner and journal package covering day, week and month: goals, budget, habits and review, in A4, A5 and Letter files for print and tablet.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }

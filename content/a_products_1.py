@@ -55,7 +55,7 @@ PAGES['live-wallpapers'] = {
         'cta': 'اشترِ الآن',
         'cta2': 'شوف اللي جوه',
         'cta_pending': 'اطلب الآن',
-        'guarantee': 'دفع آمن عبر PayPal — التسليم بيتفق عليه معاك قبل ما تدفع',
+        'guarantee': 'دفع آمن — والتسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'الفكرة بسيطة: أنت لا تشتري حزمة صور محدودة، أنت تشتري مقعدًا دائمًا في مكتبة تتوسع. كل تصميم ننشره على تيك توك أو يوتيوب يُضاف أولًا إلى هذا المجلد، وكل تحديث يصلك تلقائيًا لأنك داخل المجلد من الأساس.',
             'المجلد منظم بتصنيفات واضحة: طبيعة، مينيمال، سيارات، أنمي، إسلامي، ألعاب، مساحات، وحوش، وحروف — ومقاسات جاهزة لكل شاشة، فما تحتاج تقص أو تعدّل قبل ما تحطها.',
@@ -96,7 +96,7 @@ PAGES['live-wallpapers'] = {
         },
         'steps_title': 'كيف يصلك المجلد؟',
         'steps': [
-            {'t': 'ادفع بأمان', 'd': 'اضغط زر PayPal وأكمل الدفع من حسابك أو ببطاقتك — بدون تسجيل جديد.'},
+            {'t': 'اطلب بأمان', 'd': 'ابعتلنا على sales700m@gmail.com — بنأكد التفاصيل والتسليم قبل أي دفع.'},
             {'t': 'افتح الرابط', 'd': 'يظهر لك رابط مجلد درايف على صفحة الشكر مباشرة بعد الدفع، ويوصلك على بريدك أيضًا.'},
             {'t': 'أضف اختصارًا', 'd': 'اضغط Add shortcut to Drive فيصبح المجلد جزءًا من درايفك وتفتحه من أي جهاز.'},
             {'t': 'حدّث متى شئت', 'd': 'افتح المجلد كل أسبوع — الملفات الجديدة تكون وصلت بالفعل.'},
@@ -116,7 +116,7 @@ PAGES['live-wallpapers'] = {
         'meta_title': 'فولدر خلفيات لايف مدى الحياة — خلفيات 4K متجددة',
         'meta_desc': 'وصول مدى الحياة لمجلد درايف متجدد: خلفيات 4K ثابتة ولايف للهاتف والكمبيوتر والتابلت، برخصة استخدام تجاري وتحديثات أسبوعية.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Digital product',
@@ -125,7 +125,7 @@ PAGES['live-wallpapers'] = {
         'nav_what': 'What you get',
         'card_title': 'Lifetime live wallpaper vault',
         'card_desc': 'A Google Drive folder that grows weekly: 4K static and live wallpapers for phone, desktop and tablet, with a commercial licence.',
-        'eyebrow': 'Instant access · lifetime',
+        'eyebrow': 'Lifetime access',
         'h1': 'A live wallpaper vault <span class="hl">for life</span>',
         'sub': 'Instead of paying $4 for a single wallpaper, pay once and open a whole Drive folder that grows every week: 4K wallpapers for phone, desktop and tablet, animated live wallpapers, and a commercial licence.',
         'bullets': [
@@ -136,7 +136,7 @@ PAGES['live-wallpapers'] = {
         'cta': 'Buy now',
         'cta2': 'See what is inside',
         'cta_pending': 'Order now',
-        'guarantee': 'Secure PayPal checkout — the access link arrives as soon as payment clears',
+        'guarantee': 'Secure checkout — delivery is agreed with you before you pay',
         'intro': [
             'You are not buying a limited pack. You are buying a permanent seat in a library that keeps expanding. Every design we publish on TikTok or YouTube lands in this folder first, and every update reaches you automatically because you are already inside it.',
             'The vault is organised by category: nature, minimal, cars, anime, Islamic, gaming, space, abstract and lettering. Each design ships in the sizes each screen actually needs, so nothing has to be cropped or resized before you use it.',
@@ -177,7 +177,7 @@ PAGES['live-wallpapers'] = {
         },
         'steps_title': 'How the vault reaches you',
         'steps': [
-            {'t': 'Pay securely', 'd': 'Hit the PayPal button and pay from your account or with a card. No new signup needed.'},
+            {'t': 'Order securely', 'd': 'Email sales700m@gmail.com — we confirm details and delivery before any payment.'},
             {'t': 'Open the link', 'd': 'The Drive folder link appears on the thank-you page right after payment, and lands in your inbox too.'},
             {'t': 'Add a shortcut', 'd': 'Tap Add shortcut to Drive so the folder lives in your own Drive and opens from any device.'},
             {'t': 'Refresh whenever', 'd': 'Open the folder next week. The new files are already there.'},
@@ -197,7 +197,7 @@ PAGES['live-wallpapers'] = {
         'meta_title': 'Lifetime live wallpaper vault — 4K, updated weekly',
         'meta_desc': 'Lifetime access to a growing Drive folder of 4K static and live wallpapers for phone, desktop and tablet, with a commercial licence and weekly updates.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -287,7 +287,7 @@ PAGES['kids-interactive'] = {
         'meta_title': 'باندل كتب تفاعلية تعليمية للأطفال — جاهز للطباعة',
         'meta_desc': 'باندل كتب تعليمية تفاعلية للأطفال من 3 إلى 8 سنوات: حروف وأرقام وأشكال وكلمات، بأنشطة متنوعة ونسخة PDF جاهزة للطباعة بمقاس A4.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Digital product',
@@ -365,6 +365,6 @@ PAGES['kids-interactive'] = {
         'meta_title': 'Interactive learning books for kids — print ready',
         'meta_desc': 'A bundle of interactive teaching books for ages 3 to 8: letters, numbers, shapes and first words, with hands-on activities and A4 print-ready PDFs.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }

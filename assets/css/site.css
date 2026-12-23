@@ -238,6 +238,8 @@ html[dir="rtl"] .quote{border-radius:14px 0 0 14px}
 .pkg-list li{display:flex;gap:8px;align-items:flex-start}
 .pkg-list .tick{flex:none;width:20px;height:20px;border-radius:6px;background:var(--tint);color:var(--accent);display:grid;place-items:center;font-size:11px;font-weight:900}
 .fx-note{font-size:13px;color:var(--muted);text-align:center;margin-top:22px}
+.fx-approx{font-weight:500}
+@media (max-width:560px){.fx-approx{display:block;margin-top:3px;line-height:1.5}}
 @media (max-width:960px){.pkgs{grid-template-columns:1fr}}
 .hero-img{width:min(340px,80%);margin-inline:auto;filter:drop-shadow(0 30px 50px rgba(13,17,23,.28));border-radius:34px}
 .charge-note{font-size:12.5px;color:var(--muted);margin-top:8px;text-align:center;line-height:1.5}

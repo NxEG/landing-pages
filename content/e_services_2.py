@@ -84,7 +84,7 @@ PAGES['app-development'] = {
         'meta_title': 'تصميم وبرمجة تطبيق كامل — من الفكرة للتسليم',
         'meta_desc': 'خدمة تصميم وبرمجة تطبيق كامل: تحديد النطاق، تصميم شاشات عربية، برمجة واختبار على جهاز حقيقي، وتسليم بالملفات المصدرية.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Service',
@@ -159,7 +159,7 @@ PAGES['app-development'] = {
         'meta_title': 'Full app design and build — idea to handover',
         'meta_desc': 'An app design and build service: scope definition, native Arabic screens, build and real-device testing, handed over with source files.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -247,7 +247,7 @@ PAGES['wordpress-site'] = {
         'meta_title': 'إعداد موقع ووردبريس كامل — سريع وآمن',
         'meta_desc': 'خدمة إعداد وبرمجة موقع ووردبريس كامل: تثبيت وقالب سريع وصفحات أساسية وإعداد سيو وربط Search Console وحماية ونسخ احتياطي.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Service',
@@ -323,7 +323,7 @@ PAGES['wordpress-site'] = {
         'meta_title': 'Complete WordPress site setup — fast and secure',
         'meta_desc': 'A full WordPress build and setup service: installation, a fast theme, core pages, SEO settings, Search Console, security and backups.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -410,7 +410,7 @@ PAGES['github-site'] = {
         'meta_title': 'موقع على GitHub بدومين خاص — بدون اشتراك شهري',
         'meta_desc': 'خدمة بناء موقع كامل على GitHub Pages بدومين خاص وشهادة HTTPS وخريطة موقع وربط Search Console، بدون أي اشتراك استضافة شهري.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Service',
@@ -485,6 +485,6 @@ PAGES['github-site'] = {
         'meta_title': 'A site on GitHub with your own domain — no monthly fee',
         'meta_desc': 'A full site built on GitHub Pages with your own domain, HTTPS, a sitemap and Search Console connected, with no monthly hosting subscription.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }

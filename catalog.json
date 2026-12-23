@@ -2,64 +2,74 @@
   "business": "sales700m@gmail.com",
   "site_base": "https://nxeg.github.io/landing-pages",
   "price_mode": "live",
+  "currency_note": "Arabic pages price in riyals (catalog sar = usd x 3.75, enforced by build.py) and carry one line next to the price: payment is charged in USD and the riyal amount is approximate. English pages price in USD. JSON-LD priceCurrency follows the page.",
   "price_mode_note": "live = show and charge the price below. placeholder = every price on all 34 pages renders as \"— ريال\" / \"— USD\" with data-price-placeholder and buy buttons fall back to email. One word here changes the whole site.",
   "checkout": "closed",
-  "checkout_note": "closed = no PayPal button anywhere; every CTA asks the buyer to message us and delivery is agreed before any payment. Switch to \"open\" only when a verified delivery path exists.",
+  "checkout_note": "closed = no checkout button anywhere; every CTA asks the buyer to message us and delivery is agreed before any payment. This is the global fallback only. The per-product switch is items[<key>].payment_link: empty = that page keeps the closed CTA, set = one button to that URL and nothing else. Set a link only when a verified delivery path exists.",
   "prices_source": "Set by Ahmed, Dec 20 2026 7:01 PM: \"حط اسعار مناسبة ... وباقي الاسعار حط المتوسط المناسب وعرض قوي\" + 7:02 PM \"كل الاسعار بالدولار في النسخة الانجليزية .. وبالريال في العربية\". SAR = USD x 3.75, enforced by build.py.",
   "items": {
     "live-wallpapers": {
       "usd": 6.99,
       "sar": 26,
       "note_ar": "دفعة واحدة — وصول مدى الحياة",
-      "note_en": "One-time payment — lifetime access"
+      "note_en": "One-time payment — lifetime access",
+      "payment_link": ""
     },
     "kids-interactive": {
       "usd": 14.99,
       "sar": 56,
       "note_ar": "دفعة واحدة — ملكية مدى الحياة",
-      "note_en": "One-time payment — lifetime ownership"
+      "note_en": "One-time payment — lifetime ownership",
+      "payment_link": ""
     },
     "kids-comics": {
       "usd": 12.99,
       "sar": 49,
       "note_ar": "دفعة واحدة — ملكية مدى الحياة",
-      "note_en": "One-time payment — lifetime ownership"
+      "note_en": "One-time payment — lifetime ownership",
+      "payment_link": ""
     },
     "recipes-bundle": {
       "usd": 11.99,
       "sar": 45,
       "note_ar": "دفعة واحدة — ملكية مدى الحياة",
-      "note_en": "One-time payment — lifetime ownership"
+      "note_en": "One-time payment — lifetime ownership",
+      "payment_link": ""
     },
     "planners": {
       "usd": 9.99,
       "sar": 38,
       "note_ar": "دفعة واحدة — ملكية مدى الحياة",
-      "note_en": "One-time payment — lifetime ownership"
+      "note_en": "One-time payment — lifetime ownership",
+      "payment_link": ""
     },
     "ai-prompts": {
       "usd": 8.99,
       "sar": 34,
       "note_ar": "دفعة واحدة — ملكية مدى الحياة",
-      "note_en": "One-time payment — lifetime ownership"
+      "note_en": "One-time payment — lifetime ownership",
+      "payment_link": ""
     },
     "wall-art": {
       "usd": 7.99,
       "sar": 30,
       "note_ar": "دفعة واحدة — تجديد مدى الحياة",
-      "note_en": "One-time payment — lifetime updates"
+      "note_en": "One-time payment — lifetime updates",
+      "payment_link": ""
     },
     "clipart": {
       "usd": 7.99,
       "sar": 30,
       "note_ar": "دفعة واحدة — تجديد مدى الحياة",
-      "note_en": "One-time payment — lifetime updates"
+      "note_en": "One-time payment — lifetime updates",
+      "payment_link": ""
     },
     "custom-live-wallpaper": {
       "usd": 19.99,
       "sar": 75,
       "note_ar": "سعر ثابت للخدمة الشخصية",
-      "note_en": "Fixed price for a personal service"
+      "note_en": "Fixed price for a personal service",
+      "payment_link": ""
     },
     "seo-service": {
       "usd": 349,
@@ -89,49 +99,56 @@
           "for_ar": "الحل المتكامل للكلمات الصعبة",
           "for_en": "The full package for hard keywords"
         }
-      ]
+      ],
+      "payment_link": ""
     },
     "backlinks": {
       "usd": 79,
       "sar": 296,
       "from": true,
       "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
-      "note_en": "Starting price — fixed before work begins"
+      "note_en": "Starting price — fixed before work begins",
+      "payment_link": ""
     },
     "app-development": {
       "usd": 529,
       "sar": 1984,
       "from": true,
       "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
-      "note_en": "Starting price — fixed before work begins"
+      "note_en": "Starting price — fixed before work begins",
+      "payment_link": ""
     },
     "wordpress-site": {
       "usd": 219,
       "sar": 821,
       "from": true,
       "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
-      "note_en": "Starting price — fixed before work begins"
+      "note_en": "Starting price — fixed before work begins",
+      "payment_link": ""
     },
     "github-site": {
       "usd": 139,
       "sar": 521,
       "from": true,
       "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
-      "note_en": "Starting price — fixed before work begins"
+      "note_en": "Starting price — fixed before work begins",
+      "payment_link": ""
     },
     "ebook-service": {
       "usd": 109,
       "sar": 409,
       "from": true,
       "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
-      "note_en": "Starting price — fixed before work begins"
+      "note_en": "Starting price — fixed before work begins",
+      "payment_link": ""
     },
     "branding": {
       "usd": 239,
       "sar": 896,
       "from": true,
       "note_ar": "السعر يبدأ من — يُثبَّت قبل البدء",
-      "note_en": "Starting price — fixed before work begins"
+      "note_en": "Starting price — fixed before work begins",
+      "payment_link": ""
     }
   }
 }

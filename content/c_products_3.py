@@ -82,7 +82,7 @@ PAGES['ai-prompts'] = {
         'meta_title': 'باكيدج برومبتات الذكاء الاصطناعي للصور والفيديو',
         'meta_desc': '٨٠ أمرًا جاهزًا للصور والفيديو والتعديل، بشرح عربي تحت كل أمر ودليل أدوات في ٤ ملفات PDF.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Digital product',
@@ -155,7 +155,7 @@ PAGES['ai-prompts'] = {
         'meta_title': 'AI prompt package for images and short video',
         'meta_desc': '80 ready prompts for images, video and adjustments, with an Arabic explanation under each and a tool guide, in 4 PDF files.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -187,7 +187,7 @@ PAGES['wall-art'] = {
         'cta': 'اشترِ الآن',
         'cta2': 'شوف المحتوى',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'دفع آمن عبر PayPal — التسليم بيتفق عليه معاك قبل ما تدفع',
+        'guarantee': 'دفع آمن — والتسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'التصميم الجداري الجيد يعمل في مكانه: لوحة واحدة على حائط فارغ تغيّر إحساس الغرفة كلها. لهذا التصاميم هنا مبنية بألوان محدودة وتكوين هادئ، تصلح لغرفة نوم أو مكتب أو مدخل، ولا تصرخ في وجه من ينظر.',
             'كل تصميم يأتي بأكثر من مقاس ونسبة، فتقدر تأطره كما هو أو تطبعه على كانفس. والملفات مهيأة للطباعة بدقة كافية للتكبير دون تكسير.',
@@ -223,7 +223,7 @@ PAGES['wall-art'] = {
         },
         'steps_title': 'كيف يصلك المجلد',
         'steps': [
-            {'t': 'ادفع', 'd': 'أكمل الدفع عبر PayPal.'},
+            {'t': 'اطلب', 'd': 'ابعتلنا على sales700m@gmail.com وأكد التفاصيل قبل أي دفع.'},
             {'t': 'افتح الرابط', 'd': 'يظهر رابط مجلد درايف بعد الدفع ويصلك على بريدك.'},
             {'t': 'اختر واطبع', 'd': 'حمّل التصميم بالمقاس المناسب واطبعه عند أي مطبعة.'},
             {'t': 'ارجع كل فترة', 'd': 'المجلد يتجدد، فافتحه بين الحين والآخر لتصاميم جديدة.'},
@@ -242,7 +242,7 @@ PAGES['wall-art'] = {
         'meta_title': 'فولدر Wall Art متجدد مدى الحياة — تصاميم للطباعة',
         'meta_desc': 'وصول مدى الحياة لمجلد تصاميم جدارية متجدد بجودة طباعة عالية ومقاسات جاهزة للتأطير والكانفس، بدفعة واحدة.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Digital product · growing',
@@ -262,7 +262,7 @@ PAGES['wall-art'] = {
         'cta': 'Buy now',
         'cta2': 'See the contents',
         'cta_pending': 'Order and get the price',
-        'guarantee': 'Secure PayPal checkout — the access link arrives as soon as payment clears',
+        'guarantee': 'Secure checkout — delivery is agreed with you before you pay',
         'intro': [
             'Good wall art works where it hangs: one print on an empty wall changes the feel of the whole room. So these designs are built with limited palettes and calm composition, suited to a bedroom, an office or an entryway, without shouting at whoever looks.',
             'Every design comes in more than one size and ratio, so you can frame it as is or print it on canvas. The files are prepared at a resolution that survives enlargement.',
@@ -298,7 +298,7 @@ PAGES['wall-art'] = {
         },
         'steps_title': 'How the vault reaches you',
         'steps': [
-            {'t': 'Pay', 'd': 'Complete payment through PayPal.'},
+            {'t': 'Order', 'd': 'Email sales700m@gmail.com and confirm the details before any payment.'},
             {'t': 'Open the link', 'd': 'The Drive folder link appears after payment and lands in your inbox.'},
             {'t': 'Choose and print', 'd': 'Download the size you need and print at any print shop.'},
             {'t': 'Come back', 'd': 'The folder grows, so check it now and then for new designs.'},
@@ -317,7 +317,7 @@ PAGES['wall-art'] = {
         'meta_title': 'Lifetime wall art vault — print ready designs',
         'meta_desc': 'Lifetime access to a growing wall art folder with high resolution print files and frame-ready sizes for canvas and framing, in one payment.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
 
@@ -349,7 +349,7 @@ PAGES['clipart'] = {
         'cta': 'اشترِ الآن',
         'cta2': 'شوف المحتوى',
         'cta_pending': 'اطلب واعرف السعر',
-        'guarantee': 'دفع آمن عبر PayPal — التسليم بيتفق عليه معاك قبل ما تدفع',
+        'guarantee': 'دفع آمن — والتسليم بيتفق عليه معاك قبل ما تدفع',
         'intro': [
             'الكليب آرت الجيد يوفّر وقتًا أكثر مما يوفّر مالًا: رسمة واحدة نظيفة تغني عن ساعة عمل في برنامج تصميم. لهذا الملفات هنا بخلفية شفافة تمامًا، وبخطوط نظيفة تصلح للتكبير دون أن تتكسر الحواف.',
             'المجلد منظم بتصنيفات تستخدمها فعلًا: رسومات تعليمية للفصول، وعناصر موسمية للأعياد والمواسم، وعناصر أعمال وتقارير، ورسومات أطفال وحيوانات. وكل تصنيف يتجدد مع الوقت.',
@@ -385,7 +385,7 @@ PAGES['clipart'] = {
         },
         'steps_title': 'كيف يصلك المجلد',
         'steps': [
-            {'t': 'ادفع', 'd': 'أكمل الدفع عبر PayPal.'},
+            {'t': 'اطلب', 'd': 'ابعتلنا على sales700m@gmail.com وأكد التفاصيل قبل أي دفع.'},
             {'t': 'افتح الرابط', 'd': 'يظهر رابط مجلد درايف بعد الدفع ويصلك على بريدك.'},
             {'t': 'حمّل ما تحتاجه', 'd': 'نزّل التصنيف الذي تستخدمه فقط، لا كل المجلد.'},
             {'t': 'ارجع كل فترة', 'd': 'المجلد يتجدد بتصنيفات وعناصر جديدة.'},
@@ -404,7 +404,7 @@ PAGES['clipart'] = {
         'meta_title': 'فولدر كليب آرت متجدد مدى الحياة — PNG شفاف',
         'meta_desc': 'وصول مدى الحياة لمجلد كليب آرت متجدد بملفات PNG بخلفية شفافة ورخصة تجارية، للمعلمين والمصممين وأصحاب المتاجر.',
         'foot_line': 'منتجات رقمية وخدمات — كل التفاصيل بتتأكد قبل الدفع.',
-        'foot_legal': 'الدفع عبر PayPal. للاستفسار: sales700m@gmail.com',
+        'foot_legal': 'الدفع والتسليم بيتأكدوا قبل ما نبدأ. للاستفسار: sales700m@gmail.com',
     },
     'en': {
         'kind_label': 'Digital product · growing',
@@ -424,7 +424,7 @@ PAGES['clipart'] = {
         'cta': 'Buy now',
         'cta2': 'See the contents',
         'cta_pending': 'Order and get the price',
-        'guarantee': 'Secure PayPal checkout — the access link arrives as soon as payment clears',
+        'guarantee': 'Secure checkout — delivery is agreed with you before you pay',
         'intro': [
             'Good clip art saves more time than money: one clean drawing replaces an hour in a design tool. So the files here have fully transparent backgrounds and clean linework that enlarges without breaking at the edges.',
             'The folder is organised by categories you actually use: classroom graphics, seasonal elements for holidays and seasons, business and report icons, and children and animal artwork. Every category grows over time.',
@@ -460,7 +460,7 @@ PAGES['clipart'] = {
         },
         'steps_title': 'How the vault reaches you',
         'steps': [
-            {'t': 'Pay', 'd': 'Complete payment through PayPal.'},
+            {'t': 'Order', 'd': 'Email sales700m@gmail.com and confirm the details before any payment.'},
             {'t': 'Open the link', 'd': 'The Drive folder link appears after payment and lands in your inbox.'},
             {'t': 'Download what you need', 'd': 'Grab only the category you are using, not the whole vault.'},
             {'t': 'Come back', 'd': 'The folder grows with new categories and elements.'},
@@ -479,6 +479,6 @@ PAGES['clipart'] = {
         'meta_title': 'Lifetime clip art vault — transparent PNG',
         'meta_desc': 'Lifetime access to a growing clip art folder with transparent PNG files and a commercial licence, for teachers, designers and shop owners.',
         'foot_line': 'Digital products and services — every detail is confirmed before you pay.',
-        'foot_legal': 'Payments handled by PayPal. Questions: sales700m@gmail.com',
+        'foot_legal': 'Payment and delivery are confirmed before we start. Questions: sales700m@gmail.com',
     },
 }
