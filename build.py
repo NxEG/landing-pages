@@ -659,7 +659,8 @@ def main():
     write('index.html', render_hub(pages))
     write('thank-you/index.html', open(os.path.join(ROOT, 'thank-you.html'), encoding='utf-8').read())
     write('404.html', open(os.path.join(ROOT, '404.html'), encoding='utf-8').read())
-    urls = [f'{BASE}/', f'{BASE}/thank-you/']
+    # thank-you is a post-form page, not a page a reader starts from: kept out of the sitemap
+    urls = [f'{BASE}/']
     for slug, p in pages.items():
         urls.append(BASE + p['path'])
         if p['kind'] != 'offer':
